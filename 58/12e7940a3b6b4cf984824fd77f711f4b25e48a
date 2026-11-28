@@ -1,0 +1,21 @@
+README.md
+  s_bd727139b4de9d::t_434a22962d19b1 62-78,111
+.github/workflows/pages.yml
+  s_bd727139b4de9d::t_2cc4e224cdff31 1-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5812e7940a3b6b4cf984824fd77f711f4b25e48a",
+  "prompts": {},
+  "sessions": {
+    "s_bd727139b4de9d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87d5d6fd-ff80-4958-89c2-1051e749660f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Micael Levi Lima Cavalcante <micalevisk@gmail.com>"
+    }
+  }
+}

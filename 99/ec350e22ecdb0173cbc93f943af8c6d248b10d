@@ -1,0 +1,20 @@
+README.md
+  s_46acb15b6f101a::t_f51173dbb7dee7 112
+  s_46acb15b6f101a::t_83f05fdcba6761 17-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "99ec350e22ecdb0173cbc93f943af8c6d248b10d",
+  "prompts": {},
+  "sessions": {
+    "s_46acb15b6f101a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2616b339-415d-483a-bed7-cfa77b26ea2c",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Micael Levi Lima Cavalcante <micalevisk@gmail.com>"
+    }
+  }
+}

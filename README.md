@@ -59,6 +59,23 @@ Use the sort buttons to order the cards. Type in the filter box to narrow by rep
 name. The issue count links to the repository's issue list filtered with
 `-linked:pr`, and the PR count links to its pull requests page.
 
+## Deployment
+
+The dashboard is published on GitHub Pages at
+<https://micalevisk.github.io/nestjs-org-dashboard/>.
+
+The `.github/workflows/pages.yml` workflow runs every 6 hours, on every push
+to `main`, and on demand. Each run executes `scripts/fetch-repos.sh` with the
+workflow's `GITHUB_TOKEN`, commits the refreshed `data/repos.json` back to
+`main`, and deploys the site files from the repository root to Pages.
+
+To refresh right away:
+
+```sh
+gh workflow run pages.yml
+gh run watch
+```
+
 ## Data shape
 
 ```json
@@ -91,4 +108,5 @@ app.js                 fetches the JSON, renders summary and sortable repo cards
 scripts/fetch-repos.sh gh + jq script that produces data/repos.json
 scripts/dev.sh         runs fetch-repos.sh, serves the folder, opens the browser
 data/repos.json        generated data
+.github/workflows/pages.yml  scheduled refresh and Pages deploy
 ```

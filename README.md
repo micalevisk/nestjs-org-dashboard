@@ -14,6 +14,10 @@ pull-request icon. Only open issues **without** such a link are shown, so the
 number is the issues nobody has a PR for yet. The total open-issue count is
 still stored in the data and shown in the cell tooltip.
 
+## Demo
+
+![Dashboard listing nestjs repositories with their open issues without a linked pull request and open pull requests](assets/demo.png)
+
 ## Prerequisites
 
 - [`gh`](https://cli.github.com/) authenticated (`gh auth login`)
@@ -105,6 +109,7 @@ gh run watch
 index.html             page markup and styles
 favicon.png            NestJS logo used as the page icon
 app.js                 fetches the JSON, renders summary and sortable repo cards
+assets/demo.png        screenshot shown in this README
 scripts/fetch-repos.sh gh + jq script that produces data/repos.json
 scripts/dev.sh         runs fetch-repos.sh, serves the folder, opens the browser
 data/repos.json        generated data

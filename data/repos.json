@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-11-28T16:45:33Z",
+  "generatedAt": "2026-11-28T23:49:19Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -21,10 +21,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 22,
-      "pushedAt": "2026-11-28T15:02:39Z",
+      "pushedAt": "2026-11-28T18:51:03Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 3
+      "openPullRequests": 2
     },
     {
       "name": "authentication",
@@ -33,10 +33,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 17,
-      "pushedAt": "2026-11-28T15:02:34Z",
+      "pushedAt": "2026-11-28T18:51:15Z",
       "openIssues": 3,
       "openIssuesUnlinked": 3,
-      "openPullRequests": 7
+      "openPullRequests": 6
     },
     {
       "name": "authorization",
@@ -45,10 +45,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 10,
-      "pushedAt": "2026-11-28T15:06:32Z",
+      "pushedAt": "2026-11-28T18:50:54Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 2
+      "openPullRequests": 1
     },
     {
       "name": "awesome-nestjs",
@@ -69,10 +69,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 711,
-      "pushedAt": "2026-11-28T14:59:28Z",
+      "pushedAt": "2026-11-28T18:52:18Z",
       "openIssues": 5,
       "openIssuesUnlinked": 5,
-      "openPullRequests": 10
+      "openPullRequests": 9
     },
     {
       "name": "cache-manager",
@@ -81,10 +81,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 170,
-      "pushedAt": "2026-11-28T15:02:21Z",
+      "pushedAt": "2026-11-28T18:53:23Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 3
+      "openPullRequests": 2
     },
     {
       "name": "config",
@@ -93,10 +93,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 596,
-      "pushedAt": "2026-11-28T15:07:32Z",
+      "pushedAt": "2026-11-28T18:49:48Z",
       "openIssues": 3,
       "openIssuesUnlinked": 3,
-      "openPullRequests": 2
+      "openPullRequests": 1
     },
     {
       "name": "courses.nestjs.com",
@@ -117,10 +117,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 948,
-      "pushedAt": "2026-11-28T15:00:44Z",
+      "pushedAt": "2026-11-28T18:54:14Z",
       "openIssues": 2,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 4
+      "openPullRequests": 3
     },
     {
       "name": "docs.nestjs.com",
@@ -130,8 +130,8 @@
       "isFork": false,
       "stars": 1374,
       "pushedAt": "2026-11-28T15:02:43Z",
-      "openIssues": 6,
-      "openIssuesUnlinked": 4,
+      "openIssues": 7,
+      "openIssuesUnlinked": 5,
       "openPullRequests": 15
     },
     {
@@ -141,10 +141,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 24,
-      "pushedAt": "2026-11-28T15:06:10Z",
+      "pushedAt": "2026-11-28T18:52:50Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 2
+      "openPullRequests": 1
     },
     {
       "name": "elasticsearch",
@@ -153,10 +153,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 415,
-      "pushedAt": "2026-11-28T15:05:15Z",
+      "pushedAt": "2026-11-28T18:54:54Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 2
+      "openPullRequests": 1
     },
     {
       "name": "event-emitter",
@@ -165,10 +165,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 251,
-      "pushedAt": "2026-11-28T15:05:00Z",
+      "pushedAt": "2026-11-28T18:54:54Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 1
+      "openPullRequests": 0
     },
     {
       "name": "example-ai-chat-backend",
@@ -357,10 +357,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1558,
-      "pushedAt": "2026-11-28T15:07:44Z",
+      "pushedAt": "2026-11-28T18:54:10Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 11
+      "openPullRequests": 10
     },
     {
       "name": "http-client",
@@ -369,10 +369,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 11,
-      "pushedAt": "2026-11-28T15:04:59Z",
+      "pushedAt": "2026-11-28T18:53:49Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 1
+      "openPullRequests": 0
     },
     {
       "name": "i18n",
@@ -381,10 +381,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 6,
-      "pushedAt": "2026-11-28T15:04:14Z",
+      "pushedAt": "2026-11-28T18:51:10Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 2
+      "openPullRequests": 1
     },
     {
       "name": "idempotency",
@@ -393,10 +393,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 6,
-      "pushedAt": "2026-11-28T15:05:20Z",
+      "pushedAt": "2026-11-28T18:51:06Z",
       "openIssues": 2,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 3
+      "openPullRequests": 2
     },
     {
       "name": "jwt",
@@ -405,10 +405,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 689,
-      "pushedAt": "2026-11-28T15:05:09Z",
+      "pushedAt": "2026-11-28T18:50:52Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 2
+      "openPullRequests": 1
     },
     {
       "name": "locks",
@@ -417,10 +417,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 13,
-      "pushedAt": "2026-11-28T15:02:12Z",
+      "pushedAt": "2026-11-28T18:52:26Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 5
+      "openPullRequests": 4
     },
     {
       "name": "mail",
@@ -429,10 +429,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 10,
-      "pushedAt": "2026-11-28T13:45:09Z",
+      "pushedAt": "2026-11-28T18:55:32Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 2
+      "openPullRequests": 1
     },
     {
       "name": "mapped-types",
@@ -441,10 +441,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 444,
-      "pushedAt": "2026-11-28T15:05:09Z",
+      "pushedAt": "2026-11-28T18:49:25Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 2
+      "openPullRequests": 1
     },
     {
       "name": "mcp",
@@ -453,10 +453,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 19,
-      "pushedAt": "2026-11-28T13:38:02Z",
+      "pushedAt": "2026-11-28T18:52:09Z",
       "openIssues": 2,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 2
+      "openPullRequests": 1
     },
     {
       "name": "mongoose",
@@ -465,10 +465,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 576,
-      "pushedAt": "2026-11-28T15:04:08Z",
+      "pushedAt": "2026-11-28T18:52:52Z",
       "openIssues": 2,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 2
+      "openPullRequests": 1
     },
     {
       "name": "nest",
@@ -476,11 +476,11 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77136,
-      "pushedAt": "2026-11-28T13:39:56Z",
-      "openIssues": 13,
-      "openIssuesUnlinked": 11,
-      "openPullRequests": 39
+      "stars": 77138,
+      "pushedAt": "2026-11-28T18:54:04Z",
+      "openIssues": 16,
+      "openIssuesUnlinked": 13,
+      "openPullRequests": 44
     },
     {
       "name": "nest-cli",
@@ -489,10 +489,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2210,
-      "pushedAt": "2026-11-28T15:07:46Z",
+      "pushedAt": "2026-11-28T18:51:54Z",
       "openIssues": 6,
       "openIssuesUnlinked": 5,
-      "openPullRequests": 10
+      "openPullRequests": 9
     },
     {
       "name": "nestjs.com",
@@ -513,10 +513,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 17,
-      "pushedAt": "2026-11-28T15:04:25Z",
+      "pushedAt": "2026-11-28T18:51:50Z",
       "openIssues": 2,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 3
+      "openPullRequests": 2
     },
     {
       "name": "passport",
@@ -525,10 +525,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 562,
-      "pushedAt": "2026-11-28T15:03:36Z",
+      "pushedAt": "2026-11-28T18:51:43Z",
       "openIssues": 3,
       "openIssuesUnlinked": 3,
-      "openPullRequests": 2
+      "openPullRequests": 1
     },
     {
       "name": "resilience",
@@ -537,10 +537,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 17,
-      "pushedAt": "2026-11-28T15:00:56Z",
+      "pushedAt": "2026-11-28T18:55:35Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 2
+      "openPullRequests": 1
     },
     {
       "name": "schedule",
@@ -549,10 +549,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 429,
-      "pushedAt": "2026-11-28T15:07:21Z",
+      "pushedAt": "2026-11-28T18:50:25Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 3
+      "openPullRequests": 2
     },
     {
       "name": "schematics",
@@ -561,10 +561,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 434,
-      "pushedAt": "2026-11-28T15:05:59Z",
+      "pushedAt": "2026-11-28T18:53:01Z",
       "openIssues": 2,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 5
+      "openPullRequests": 4
     },
     {
       "name": "serve-static",
@@ -573,10 +573,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 516,
-      "pushedAt": "2026-11-28T15:03:57Z",
+      "pushedAt": "2026-11-28T18:53:22Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 5
+      "openPullRequests": 4
     },
     {
       "name": "storage",
@@ -585,10 +585,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 14,
-      "pushedAt": "2026-11-28T15:07:22Z",
+      "pushedAt": "2026-11-28T18:51:56Z",
       "openIssues": 2,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 3
+      "openPullRequests": 2
     },
     {
       "name": "store-kit",
@@ -597,10 +597,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1,
-      "pushedAt": "2026-11-28T15:00:52Z",
+      "pushedAt": "2026-11-28T18:55:04Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 2
+      "openPullRequests": 1
     },
     {
       "name": "swagger",
@@ -609,10 +609,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1907,
-      "pushedAt": "2026-11-28T15:01:08Z",
+      "pushedAt": "2026-11-28T18:51:40Z",
       "openIssues": 5,
       "openIssuesUnlinked": 4,
-      "openPullRequests": 14
+      "openPullRequests": 13
     },
     {
       "name": "terminus",
@@ -621,7 +621,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 747,
-      "pushedAt": "2026-11-28T11:15:35Z",
+      "pushedAt": "2026-11-28T18:53:28Z",
       "openIssues": 8,
       "openIssuesUnlinked": 7,
       "openPullRequests": 9
@@ -645,10 +645,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2171,
-      "pushedAt": "2026-11-28T15:02:07Z",
+      "pushedAt": "2026-11-28T18:53:02Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 3
+      "openPullRequests": 2
     },
     {
       "name": "typescript-starter",
@@ -669,10 +669,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 7,
-      "pushedAt": "2026-11-28T15:03:02Z",
+      "pushedAt": "2026-11-28T18:54:36Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 3
+      "openPullRequests": 2
     },
     {
       "name": "workflows",
@@ -681,10 +681,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 10,
-      "pushedAt": "2026-11-28T15:03:50Z",
+      "pushedAt": "2026-11-28T18:55:00Z",
       "openIssues": 1,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 2
+      "openPullRequests": 1
     }
   ]
 }

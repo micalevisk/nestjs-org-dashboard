@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-11-29T13:35:46Z",
+  "generatedAt": "2026-11-29T20:44:28Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -130,9 +130,9 @@
       "isFork": false,
       "stars": 1374,
       "pushedAt": "2026-11-28T15:02:43Z",
-      "openIssues": 7,
-      "openIssuesUnlinked": 3,
-      "openPullRequests": 16
+      "openIssues": 8,
+      "openIssuesUnlinked": 4,
+      "openPullRequests": 20
     },
     {
       "name": "drizzle",
@@ -273,7 +273,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1,
-      "pushedAt": "2026-11-28T15:02:31Z",
+      "pushedAt": "2026-11-29T19:15:48Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 9
@@ -444,7 +444,7 @@
       "pushedAt": "2026-11-28T18:49:25Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 1
+      "openPullRequests": 2
     },
     {
       "name": "mcp",
@@ -476,7 +476,7 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77157,
+      "stars": 77169,
       "pushedAt": "2026-11-28T18:54:04Z",
       "openIssues": 17,
       "openIssuesUnlinked": 11,
@@ -492,7 +492,7 @@
       "pushedAt": "2026-11-28T18:51:54Z",
       "openIssues": 6,
       "openIssuesUnlinked": 4,
-      "openPullRequests": 9
+      "openPullRequests": 11
     },
     {
       "name": "nestjs.com",
@@ -611,8 +611,8 @@
       "stars": 1907,
       "pushedAt": "2026-11-29T06:56:44Z",
       "openIssues": 5,
-      "openIssuesUnlinked": 3,
-      "openPullRequests": 11
+      "openIssuesUnlinked": 2,
+      "openPullRequests": 12
     },
     {
       "name": "terminus",
@@ -621,10 +621,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 747,
-      "pushedAt": "2026-11-29T02:57:35Z",
+      "pushedAt": "2026-11-29T19:16:54Z",
       "openIssues": 8,
       "openIssuesUnlinked": 6,
-      "openPullRequests": 9
+      "openPullRequests": 11
     },
     {
       "name": "throttler",
@@ -633,7 +633,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 714,
-      "pushedAt": "2026-11-28T15:06:38Z",
+      "pushedAt": "2026-11-29T15:18:27Z",
       "openIssues": 3,
       "openIssuesUnlinked": 1,
       "openPullRequests": 17
@@ -684,7 +684,7 @@
       "pushedAt": "2026-11-28T18:55:00Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 1
+      "openPullRequests": 3
     }
   ]
 }

@@ -1,0 +1,24 @@
+app.js
+  s_c2ba58f4009004::t_129de27d5795e8 104
+  s_c2ba58f4009004::t_feeab7abc33144 81-84,86-88,105
+README.md
+  s_c2ba58f4009004::t_10336f4c657b25 17-22,70-71
+scripts/fetch-repos.sh
+  s_c2ba58f4009004::t_d090584d65c11b 11-13,43-48,74,93,101-107,115,120-121,154-155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "af2eb6f307540336832bc07136a2c6c3e7df43e5",
+  "prompts": {},
+  "sessions": {
+    "s_c2ba58f4009004": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "edd16e09-5bf2-4195-adca-fb7b56139656",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Micael Levi Lima Cavalcante <micalevisk@gmail.com>"
+    }
+  }
+}

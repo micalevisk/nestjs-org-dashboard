@@ -78,8 +78,14 @@
     ]);
   }
 
+  // Issue authors excluded from the unlinked count, mirroring
+  // EXCLUDED_ISSUE_AUTHORS in scripts/fetch-repos.sh.
+  const EXCLUDED_ISSUE_AUTHORS = ['app/renovate'];
+
   // GitHub issue search showing only open issues with no linked pull request.
-  const UNLINKED_ISSUES_QUERY = encodeURIComponent('is:issue is:open -linked:pr');
+  const UNLINKED_ISSUES_QUERY = encodeURIComponent(
+    ['is:issue', 'is:open', '-linked:pr', ...EXCLUDED_ISSUE_AUTHORS.map((a) => `-author:${a}`)].join(' ')
+  );
 
   function renderCard(repo) {
     const pushed = repo.pushedAt ? new Date(repo.pushedAt) : null;
@@ -95,8 +101,8 @@
         metric('openIssuesUnlinked', 'Issues', repo.openIssuesUnlinked, {
           href: `${repo.url}/issues?q=${UNLINKED_ISSUES_QUERY}`,
           ariaLabel: `${repo.openIssuesUnlinked} open issues without a linked pull request in ${repo.name}`,
-          title: `${repo.openIssuesUnlinked} of ${repo.openIssues} open issues have no linked pull request`,
-          labelTitle: 'Open issues without a linked pull request',
+          title: `${repo.openIssuesUnlinked} of ${repo.openIssues} open issues have no linked pull request and no bot author`,
+          labelTitle: 'Open issues without a linked pull request, bot-authored ones aside',
         }),
         metric('openPullRequests', 'Open PRs', repo.openPullRequests, {
           href: `${repo.url}/pulls`,

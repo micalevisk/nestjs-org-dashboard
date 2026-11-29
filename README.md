@@ -14,6 +14,12 @@ pull-request icon. Only open issues **without** such a link are shown, so the
 number is the issues nobody has a PR for yet. The total open-issue count is
 still stored in the data and shown in the cell tooltip.
 
+Issues opened by bots are left out as well, since they are chores rather than
+reports waiting for a fix. `renovate` and its "Dependency Dashboard" issue are
+the case this covers; the list lives in the `EXCLUDED_ISSUE_AUTHORS` array of
+`scripts/fetch-repos.sh`, mirrored by `EXCLUDED_ISSUE_AUTHORS` in `app.js` for
+the issue-list links.
+
 ## Demo
 
 ![Dashboard listing nestjs repositories with their open issues without a linked pull request and open pull requests](assets/demo.png)
@@ -61,7 +67,8 @@ Then open <http://localhost:8080>.
 
 Use the sort buttons to order the cards. Type in the filter box to narrow by repository
 name. The issue count links to the repository's issue list filtered with
-`-linked:pr`, and the PR count links to its pull requests page.
+`-linked:pr -author:app/renovate`, and the PR count links to its pull requests
+page.
 
 ## Deployment
 

@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-11-29T20:44:28Z",
+  "generatedAt": "2026-11-30T08:47:08Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -8,7 +8,7 @@
       "description": "Agent skills for Nest framework (node.js) 🕵️‍♂️",
       "isArchived": false,
       "isFork": false,
-      "stars": 170,
+      "stars": 172,
       "pushedAt": "2026-11-25T21:16:05Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
@@ -21,10 +21,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 22,
-      "pushedAt": "2026-11-29T06:53:56Z",
+      "pushedAt": "2026-11-30T08:06:55Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 0
+      "openPullRequests": 1
     },
     {
       "name": "authentication",
@@ -32,7 +32,7 @@
       "description": "An authentication module for NestJS (Node.js) 🔐",
       "isArchived": false,
       "isFork": false,
-      "stars": 17,
+      "stars": 18,
       "pushedAt": "2026-11-28T18:51:15Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
@@ -129,10 +129,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1374,
-      "pushedAt": "2026-11-28T15:02:43Z",
-      "openIssues": 8,
-      "openIssuesUnlinked": 4,
-      "openPullRequests": 20
+      "pushedAt": "2026-11-30T08:15:41Z",
+      "openIssues": 6,
+      "openIssuesUnlinked": 3,
+      "openPullRequests": 17
     },
     {
       "name": "drizzle",
@@ -141,10 +141,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 24,
-      "pushedAt": "2026-11-28T18:52:50Z",
+      "pushedAt": "2026-11-30T08:06:03Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 1
+      "openPullRequests": 2
     },
     {
       "name": "elasticsearch",
@@ -177,7 +177,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1,
-      "pushedAt": "2026-11-28T11:11:19Z",
+      "pushedAt": "2026-11-30T03:51:07Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 10
@@ -393,10 +393,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 6,
-      "pushedAt": "2026-11-28T18:51:06Z",
-      "openIssues": 2,
+      "pushedAt": "2026-11-30T08:07:58Z",
+      "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 3
+      "openPullRequests": 2
     },
     {
       "name": "jwt",
@@ -444,7 +444,7 @@
       "pushedAt": "2026-11-28T18:49:25Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 2
+      "openPullRequests": 1
     },
     {
       "name": "mcp",
@@ -476,11 +476,11 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77169,
-      "pushedAt": "2026-11-28T18:54:04Z",
-      "openIssues": 17,
-      "openIssuesUnlinked": 11,
-      "openPullRequests": 50
+      "stars": 77180,
+      "pushedAt": "2026-11-30T07:33:16Z",
+      "openIssues": 12,
+      "openIssuesUnlinked": 9,
+      "openPullRequests": 44
     },
     {
       "name": "nest-cli",
@@ -489,10 +489,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2210,
-      "pushedAt": "2026-11-28T18:51:54Z",
+      "pushedAt": "2026-11-30T08:06:12Z",
       "openIssues": 6,
       "openIssuesUnlinked": 4,
-      "openPullRequests": 11
+      "openPullRequests": 9
     },
     {
       "name": "nestjs.com",
@@ -513,10 +513,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 17,
-      "pushedAt": "2026-11-28T18:51:50Z",
+      "pushedAt": "2026-11-30T08:01:38Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 2
+      "openPullRequests": 3
     },
     {
       "name": "passport",
@@ -586,9 +586,9 @@
       "isFork": false,
       "stars": 14,
       "pushedAt": "2026-11-28T18:51:56Z",
-      "openIssues": 3,
-      "openIssuesUnlinked": 1,
-      "openPullRequests": 3
+      "openIssues": 1,
+      "openIssuesUnlinked": 0,
+      "openPullRequests": 2
     },
     {
       "name": "store-kit",
@@ -597,10 +597,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1,
-      "pushedAt": "2026-11-28T18:55:04Z",
+      "pushedAt": "2026-11-30T08:06:07Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 1
+      "openPullRequests": 2
     },
     {
       "name": "swagger",
@@ -610,9 +610,9 @@
       "isFork": false,
       "stars": 1907,
       "pushedAt": "2026-11-29T06:56:44Z",
-      "openIssues": 5,
+      "openIssues": 4,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 12
+      "openPullRequests": 11
     },
     {
       "name": "terminus",
@@ -621,10 +621,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 747,
-      "pushedAt": "2026-11-29T19:16:54Z",
+      "pushedAt": "2026-11-30T03:55:15Z",
       "openIssues": 8,
       "openIssuesUnlinked": 6,
-      "openPullRequests": 11
+      "openPullRequests": 9
     },
     {
       "name": "throttler",
@@ -633,10 +633,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 714,
-      "pushedAt": "2026-11-29T15:18:27Z",
+      "pushedAt": "2026-11-30T08:11:30Z",
       "openIssues": 3,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 17
+      "openPullRequests": 18
     },
     {
       "name": "typeorm",
@@ -669,10 +669,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 7,
-      "pushedAt": "2026-11-29T02:56:05Z",
+      "pushedAt": "2026-11-30T08:02:53Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 1
+      "openPullRequests": 2
     },
     {
       "name": "workflows",
@@ -681,10 +681,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 10,
-      "pushedAt": "2026-11-28T18:55:00Z",
+      "pushedAt": "2026-11-30T08:04:05Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 3
+      "openPullRequests": 2
     }
   ]
 }

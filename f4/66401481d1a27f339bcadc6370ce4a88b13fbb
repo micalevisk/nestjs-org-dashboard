@@ -1,0 +1,26 @@
+README.md
+  s_fd1dd8ef0f0e74::t_0a315e49da19c2 78-79,83-86
+  s_fd1dd8ef0f0e74::t_59d7a9f908604d 87
+.github/workflows/pages.yml
+  s_fd1dd8ef0f0e74::t_d9249da9614bc1 5
+app.js
+  s_fd1dd8ef0f0e74::t_5fbe3d43b356f8 26,32-47,172-185,190-191,247
+index.html
+  s_fd1dd8ef0f0e74::t_0391c1246bbb3f 37,70,142-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f466401481d1a27f339bcadc6370ce4a88b13fbb",
+  "prompts": {},
+  "sessions": {
+    "s_fd1dd8ef0f0e74": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e1c7aa21-db1d-481c-b22e-6d788ae3555d",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Micael Levi Lima Cavalcante <micalevisk@gmail.com>"
+    }
+  }
+}

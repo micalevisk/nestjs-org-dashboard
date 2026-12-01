@@ -75,10 +75,15 @@ page.
 The dashboard is published on GitHub Pages at
 <https://micalevisk.github.io/nestjs-org-dashboard/>.
 
-The `.github/workflows/pages.yml` workflow runs every 6 hours, on every push
-to `main`, and on demand. Each run executes `scripts/fetch-repos.sh` with the
+The `.github/workflows/pages.yml` workflow runs hourly, on every push to
+`main`, and on demand. Each run executes `scripts/fetch-repos.sh` with the
 workflow's `GITHUB_TOKEN`, commits the refreshed `data/repos.json` back to
 `main`, and deploys the site files from the repository root to Pages.
+
+The dashboard is a snapshot, never live: its counts reflect the last run, so
+an issue closed since then still shows. GitHub also delays or drops scheduled
+runs on public repositories, so the hourly cadence is a ceiling, not a
+guarantee. The header states the snapshot's age and turns amber past 6 hours.
 
 To refresh right away:
 

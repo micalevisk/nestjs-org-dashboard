@@ -23,11 +23,28 @@
     sortKey: 'openIssuesUnlinked',
     sortDir: 'desc',
     filter: '',
+    generatedAt: null,
   };
 
   const numberFmt = new Intl.NumberFormat();
   const dateFmt = new Intl.DateTimeFormat(undefined, { dateStyle: 'medium' });
   const dateTimeFmt = new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' });
+  const relativeFmt = new Intl.RelativeTimeFormat(undefined, { numeric: 'auto' });
+
+  // Age past which the snapshot is flagged as lagging behind GitHub.
+  const STALE_AFTER_MS = 6 * 60 * 60 * 1000;
+  const AGE_RECHECK_MS = 60 * 1000;
+
+  const AGE_UNITS = [['second', 1000], ['minute', 60000], ['hour', 3600000], ['day', 86400000]];
+
+  function relativeAge(date) {
+    const delta = date.getTime() - Date.now();
+    const magnitude = Math.abs(delta);
+    let unit = 'second';
+    let size = 1000;
+    for (const [u, s] of AGE_UNITS) if (magnitude >= s) { unit = u; size = s; }
+    return relativeFmt.format(Math.round(delta / size), unit);
+  }
 
   function showMessage(html, isError) {
     els.message.innerHTML = html;
@@ -152,12 +169,26 @@
     els.statPrs.textContent = numberFmt.format(totalPrs);
   }
 
+  function renderGenerated() {
+    const generated = state.generatedAt;
+    if (!generated) {
+      els.generated.textContent = '';
+      return;
+    }
+    const stale = Date.now() - generated.getTime() > STALE_AFTER_MS;
+    const text = `Updated ${relativeAge(generated)}` + (stale ? ' · may lag GitHub' : '');
+    if (els.generated.textContent !== text) els.generated.textContent = text;
+    els.generated.title = `Snapshot taken ${dateTimeFmt.format(generated)}`
+      + (stale ? '. The refresh job has not run since, so the counts below can differ from GitHub.' : '');
+    els.generated.classList.toggle('stale', stale);
+  }
+
   function renderHeader(data) {
     els.orgLink.textContent = data.org;
     els.orgLink.href = `https://github.com/${encodeURIComponent(data.org)}`;
     document.title = `${data.org} org dashboard`;
-    const generated = data.generatedAt ? new Date(data.generatedAt) : null;
-    els.generated.textContent = generated ? `Data generated ${dateTimeFmt.format(generated)}` : '';
+    state.generatedAt = data.generatedAt ? new Date(data.generatedAt) : null;
+    renderGenerated();
   }
 
   function bindEvents() {
@@ -213,6 +244,7 @@
 
     state.repos = data.repos;
     renderHeader(data);
+    setInterval(renderGenerated, AGE_RECHECK_MS);
     renderSummary(data);
     els.summary.hidden = false;
     els.toolbar.hidden = false;

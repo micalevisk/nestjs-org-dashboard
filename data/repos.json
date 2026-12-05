@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-05T14:41:27Z",
+  "generatedAt": "2026-12-05T19:19:41Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -22,10 +22,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 22,
-      "pushedAt": "2026-12-05T11:00:47Z",
+      "pushedAt": "2026-12-05T15:05:51Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 2,
+      "openPullRequests": 1,
       "openPullRequestsNonBot": 1
     },
     {
@@ -35,10 +35,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 18,
-      "pushedAt": "2026-12-05T10:58:00Z",
+      "pushedAt": "2026-12-05T15:03:25Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 6,
+      "openPullRequests": 5,
       "openPullRequestsNonBot": 0
     },
     {
@@ -113,10 +113,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 130,
-      "pushedAt": "2026-12-05T06:59:05Z",
+      "pushedAt": "2026-12-05T17:54:42Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 12,
+      "openPullRequests": 13,
       "openPullRequestsNonBot": 0
     },
     {
@@ -515,11 +515,11 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77305,
-      "pushedAt": "2026-12-05T09:02:06Z",
+      "stars": 77306,
+      "pushedAt": "2026-12-05T16:34:23Z",
       "openIssues": 10,
       "openIssuesUnlinked": 8,
-      "openPullRequests": 33,
+      "openPullRequests": 34,
       "openPullRequestsNonBot": 19
     },
     {
@@ -529,7 +529,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2211,
-      "pushedAt": "2026-12-05T11:01:58Z",
+      "pushedAt": "2026-12-05T15:06:19Z",
       "openIssues": 4,
       "openIssuesUnlinked": 2,
       "openPullRequests": 12,
@@ -671,7 +671,7 @@
       "description": "OpenAPI (Swagger) module for Nest framework (node.js) :earth_americas:",
       "isArchived": false,
       "isFork": false,
-      "stars": 1908,
+      "stars": 1909,
       "pushedAt": "2026-12-04T21:38:54Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
@@ -685,7 +685,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 747,
-      "pushedAt": "2026-12-05T11:03:34Z",
+      "pushedAt": "2026-12-05T15:06:00Z",
       "openIssues": 8,
       "openIssuesUnlinked": 6,
       "openPullRequests": 12,

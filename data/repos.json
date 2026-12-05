@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-05T01:51:51Z",
+  "generatedAt": "2026-12-05T10:49:23Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -21,10 +21,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 22,
-      "pushedAt": "2026-12-05T01:12:39Z",
+      "pushedAt": "2026-12-05T06:55:08Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 4
+      "openPullRequests": 3
     },
     {
       "name": "authentication",
@@ -33,10 +33,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 18,
-      "pushedAt": "2026-12-05T01:12:59Z",
+      "pushedAt": "2026-12-05T07:01:29Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 8
+      "openPullRequests": 7
     },
     {
       "name": "authorization",
@@ -56,7 +56,7 @@
       "description": "A curated list of awesome things related to NestJS 😎",
       "isArchived": false,
       "isFork": false,
-      "stars": 13213,
+      "stars": 13214,
       "pushedAt": "2026-11-28T11:12:24Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -105,7 +105,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 130,
-      "pushedAt": "2026-12-03T08:13:08Z",
+      "pushedAt": "2026-12-05T06:59:05Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
       "openPullRequests": 12
@@ -129,7 +129,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1373,
-      "pushedAt": "2026-12-04T11:56:40Z",
+      "pushedAt": "2026-12-05T09:04:10Z",
       "openIssues": 5,
       "openIssuesUnlinked": 2,
       "openPullRequests": 22
@@ -358,8 +358,8 @@
       "isFork": false,
       "stars": 1558,
       "pushedAt": "2026-12-04T00:02:49Z",
-      "openIssues": 3,
-      "openIssuesUnlinked": 1,
+      "openIssues": 4,
+      "openIssuesUnlinked": 2,
       "openPullRequests": 14
     },
     {
@@ -453,10 +453,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 19,
-      "pushedAt": "2026-12-05T01:14:50Z",
+      "pushedAt": "2026-12-05T06:59:00Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 1
+      "openPullRequests": 0
     },
     {
       "name": "mongoose",
@@ -476,11 +476,11 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77299,
-      "pushedAt": "2026-12-04T07:43:59Z",
+      "stars": 77306,
+      "pushedAt": "2026-12-05T09:02:06Z",
       "openIssues": 10,
       "openIssuesUnlinked": 8,
-      "openPullRequests": 36
+      "openPullRequests": 33
     },
     {
       "name": "nest-cli",
@@ -489,10 +489,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2211,
-      "pushedAt": "2026-12-04T08:00:25Z",
+      "pushedAt": "2026-12-05T06:58:36Z",
       "openIssues": 4,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 11
+      "openPullRequests": 13
     },
     {
       "name": "nestjs.com",
@@ -633,10 +633,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 747,
-      "pushedAt": "2026-12-05T01:08:43Z",
+      "pushedAt": "2026-12-05T07:01:21Z",
       "openIssues": 8,
       "openIssuesUnlinked": 6,
-      "openPullRequests": 13
+      "openPullRequests": 12
     },
     {
       "name": "throttler",
@@ -645,7 +645,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 715,
-      "pushedAt": "2026-12-04T01:53:31Z",
+      "pushedAt": "2026-12-05T06:57:11Z",
       "openIssues": 3,
       "openIssuesUnlinked": 1,
       "openPullRequests": 18
@@ -656,7 +656,7 @@
       "description": "TypeORM module for Nest framework (node.js)  🍇",
       "isArchived": false,
       "isFork": false,
-      "stars": 2173,
+      "stars": 2172,
       "pushedAt": "2026-12-04T08:41:20Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -693,10 +693,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 10,
-      "pushedAt": "2026-12-05T01:05:43Z",
+      "pushedAt": "2026-12-05T06:56:05Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 3
+      "openPullRequests": 2
     }
   ]
 }

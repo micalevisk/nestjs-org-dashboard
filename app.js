@@ -95,14 +95,19 @@
     ]);
   }
 
-  // Issue authors excluded from the unlinked count, mirroring
-  // EXCLUDED_ISSUE_AUTHORS in scripts/fetch-repos.sh.
-  const EXCLUDED_ISSUE_AUTHORS = ['app/renovate'];
+  // Bot authors excluded from the issue and pull-request counts, mirroring
+  // EXCLUDED_BOT_AUTHORS in scripts/fetch-repos.sh.
+  const EXCLUDED_BOT_AUTHORS = ['app/renovate', 'app/dependabot'];
+
+  const WITHOUT_BOTS = EXCLUDED_BOT_AUTHORS.map((a) => `-author:${a}`);
 
   // GitHub issue search showing only open issues with no linked pull request.
   const UNLINKED_ISSUES_QUERY = encodeURIComponent(
-    ['is:issue', 'is:open', '-linked:pr', ...EXCLUDED_ISSUE_AUTHORS.map((a) => `-author:${a}`)].join(' ')
+    ['is:issue', 'is:open', '-linked:pr', ...WITHOUT_BOTS].join(' ')
   );
+
+  // GitHub pull-request search showing only open pull requests from humans.
+  const OPEN_PRS_QUERY = encodeURIComponent(['is:pr', 'is:open', ...WITHOUT_BOTS].join(' '));
 
   function renderCard(repo) {
     const pushed = repo.pushedAt ? new Date(repo.pushedAt) : null;
@@ -121,9 +126,11 @@
           title: `${repo.openIssuesUnlinked} of ${repo.openIssues} open issues have no linked pull request and no bot author`,
           labelTitle: 'Open issues without a linked pull request, bot-authored ones aside',
         }),
-        metric('openPullRequests', 'Open PRs', repo.openPullRequests, {
-          href: `${repo.url}/pulls`,
-          ariaLabel: `${repo.openPullRequests} open pull requests in ${repo.name}`,
+        metric('openPullRequestsNonBot', 'Open PRs', repo.openPullRequestsNonBot, {
+          href: `${repo.url}/pulls?q=${OPEN_PRS_QUERY}`,
+          ariaLabel: `${repo.openPullRequestsNonBot} open pull requests without a bot author in ${repo.name}`,
+          title: `${repo.openPullRequestsNonBot} of ${repo.openPullRequests} open pull requests have no bot author`,
+          labelTitle: 'Open pull requests, bot-authored ones aside',
         }),
         metric('stars', 'Stars', repo.stars),
       ]),
@@ -163,7 +170,7 @@
 
   function renderSummary(data) {
     const totalIssues = data.repos.reduce((n, r) => n + r.openIssuesUnlinked, 0);
-    const totalPrs = data.repos.reduce((n, r) => n + r.openPullRequests, 0);
+    const totalPrs = data.repos.reduce((n, r) => n + r.openPullRequestsNonBot, 0);
     els.statRepos.textContent = numberFmt.format(data.repos.length);
     els.statIssues.textContent = numberFmt.format(totalIssues);
     els.statPrs.textContent = numberFmt.format(totalPrs);
@@ -214,10 +221,11 @@
     if (!data || typeof data !== 'object' || !Array.isArray(data.repos)) {
       throw new Error('Unexpected JSON shape: missing "repos" array.');
     }
-    // Data files generated before the linked-PR filter existed lack the field;
-    // fall back to the plain open-issue count so the page still renders.
+    // Data files generated before the linked-PR and bot filters existed lack
+    // these fields; fall back to the plain counts so the page still renders.
     for (const repo of data.repos) {
       if (typeof repo.openIssuesUnlinked !== 'number') repo.openIssuesUnlinked = repo.openIssues;
+      if (typeof repo.openPullRequestsNonBot !== 'number') repo.openPullRequestsNonBot = repo.openPullRequests;
     }
     return data;
   }

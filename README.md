@@ -2,7 +2,7 @@
 
 A small static dashboard listing every repository of the [nestjs](https://github.com/nestjs)
 GitHub organization with its number of **open issues without a linked pull request**
-and **open pull requests**.
+and **open pull requests not opened by a bot**.
 
 Issues and pull requests are counted separately. GitHub's REST `open_issues_count`
 lumps both together, so this project queries the GraphQL API instead.
@@ -14,15 +14,17 @@ pull-request icon. Only open issues **without** such a link are shown, so the
 number is the issues nobody has a PR for yet. The total open-issue count is
 still stored in the data and shown in the cell tooltip.
 
-Issues opened by bots are left out as well, since they are chores rather than
-reports waiting for a fix. `renovate` and its "Dependency Dashboard" issue are
-the case this covers; the list lives in the `EXCLUDED_ISSUE_AUTHORS` array of
-`scripts/fetch-repos.sh`, mirrored by `EXCLUDED_ISSUE_AUTHORS` in `app.js` for
-the issue-list links.
+Issues and pull requests opened by bots are left out of both counts, since they
+are chores rather than work waiting on a human. `renovate` (including its
+"Dependency Dashboard" issue) and `dependabot` are the cases this covers; the
+list lives in the `EXCLUDED_BOT_AUTHORS` array of `scripts/fetch-repos.sh`,
+mirrored by `EXCLUDED_BOT_AUTHORS` in `app.js` for the search links. The total
+open pull-request count is still stored in the data and shown in the cell
+tooltip.
 
 ## Demo
 
-![Dashboard listing nestjs repositories with their open issues without a linked pull request and open pull requests](assets/demo.png)
+![Dashboard listing nestjs repositories with their open issues without a linked pull request and open pull requests without a bot author](assets/demo.png)
 
 ## Prerequisites
 
@@ -67,8 +69,8 @@ Then open <http://localhost:8080>.
 
 Use the sort buttons to order the cards. Type in the filter box to narrow by repository
 name. The issue count links to the repository's issue list filtered with
-`-linked:pr -author:app/renovate`, and the PR count links to its pull requests
-page.
+`-linked:pr -author:app/renovate -author:app/dependabot`, and the PR count to
+its pull requests filtered with `-author:app/renovate -author:app/dependabot`.
 
 ## Deployment
 
@@ -109,7 +111,8 @@ gh run watch
       "pushedAt": "2026-09-09T10:43:36Z",
       "openIssues": 17,
       "openIssuesUnlinked": 13,
-      "openPullRequests": 52
+      "openPullRequests": 52,
+      "openPullRequestsNonBot": 38
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-06T01:44:24Z",
+  "generatedAt": "2026-12-06T10:28:41Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -34,10 +34,10 @@
       "description": "An authentication module for NestJS (Node.js) 🔐",
       "isArchived": false,
       "isFork": false,
-      "stars": 18,
+      "stars": 21,
       "pushedAt": "2026-12-05T15:03:25Z",
-      "openIssues": 1,
-      "openIssuesUnlinked": 0,
+      "openIssues": 2,
+      "openIssuesUnlinked": 1,
       "openPullRequests": 5,
       "openPullRequestsNonBot": 0
     },
@@ -60,7 +60,7 @@
       "description": "A curated list of awesome things related to NestJS 😎",
       "isArchived": false,
       "isFork": false,
-      "stars": 13213,
+      "stars": 13215,
       "pushedAt": "2026-11-28T11:12:24Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77310,
+      "stars": 77319,
       "pushedAt": "2026-12-05T16:34:23Z",
       "openIssues": 10,
       "openIssuesUnlinked": 8,
-      "openPullRequests": 34,
-      "openPullRequestsNonBot": 19
+      "openPullRequests": 36,
+      "openPullRequestsNonBot": 21
     },
     {
       "name": "nest-cli",
@@ -529,7 +529,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2211,
-      "pushedAt": "2026-12-05T15:06:19Z",
+      "pushedAt": "2026-12-06T03:36:47Z",
       "openIssues": 4,
       "openIssuesUnlinked": 2,
       "openPullRequests": 12,
@@ -685,10 +685,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 747,
-      "pushedAt": "2026-12-05T15:06:00Z",
+      "pushedAt": "2026-12-06T07:06:37Z",
       "openIssues": 8,
       "openIssuesUnlinked": 6,
-      "openPullRequests": 12,
+      "openPullRequests": 10,
       "openPullRequestsNonBot": 3
     },
     {
@@ -698,7 +698,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 715,
-      "pushedAt": "2026-12-05T21:16:03Z",
+      "pushedAt": "2026-12-06T03:37:53Z",
       "openIssues": 3,
       "openIssuesUnlinked": 1,
       "openPullRequests": 19,

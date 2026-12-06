@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-05T19:19:41Z",
+  "generatedAt": "2026-12-06T01:44:24Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -139,11 +139,11 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1373,
-      "pushedAt": "2026-12-05T09:04:10Z",
+      "pushedAt": "2026-12-05T19:45:59Z",
       "openIssues": 5,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 22,
-      "openPullRequestsNonBot": 18
+      "openPullRequests": 24,
+      "openPullRequestsNonBot": 19
     },
     {
       "name": "drizzle",
@@ -515,7 +515,7 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77306,
+      "stars": 77310,
       "pushedAt": "2026-12-05T16:34:23Z",
       "openIssues": 10,
       "openIssuesUnlinked": 8,
@@ -542,10 +542,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 190,
-      "pushedAt": "2026-12-01T09:55:17Z",
+      "pushedAt": "2026-12-05T21:09:23Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 11,
+      "openPullRequests": 12,
       "openPullRequestsNonBot": 0
     },
     {
@@ -698,10 +698,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 715,
-      "pushedAt": "2026-12-05T06:57:11Z",
+      "pushedAt": "2026-12-05T21:16:03Z",
       "openIssues": 3,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 18,
+      "openPullRequests": 19,
       "openPullRequestsNonBot": 7
     },
     {

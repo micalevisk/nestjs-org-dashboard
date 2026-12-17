@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-17T13:15:44Z",
+  "generatedAt": "2026-12-17T18:30:16Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -25,8 +25,8 @@
       "pushedAt": "2026-12-17T11:44:40Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 3,
-      "openPullRequestsNonBot": 0
+      "openPullRequests": 4,
+      "openPullRequestsNonBot": 1
     },
     {
       "name": "authentication",
@@ -142,8 +142,8 @@
       "pushedAt": "2026-12-17T07:37:49Z",
       "openIssues": 5,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 23,
-      "openPullRequestsNonBot": 17
+      "openPullRequests": 24,
+      "openPullRequestsNonBot": 18
     },
     {
       "name": "drizzle",
@@ -452,8 +452,8 @@
       "isFork": false,
       "stars": 14,
       "pushedAt": "2026-12-17T05:58:39Z",
-      "openIssues": 1,
-      "openIssuesUnlinked": 0,
+      "openIssues": 2,
+      "openIssuesUnlinked": 1,
       "openPullRequests": 4,
       "openPullRequestsNonBot": 0
     },
@@ -467,8 +467,8 @@
       "pushedAt": "2026-12-17T11:43:54Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 1,
-      "openPullRequestsNonBot": 0
+      "openPullRequests": 3,
+      "openPullRequestsNonBot": 2
     },
     {
       "name": "mapped-types",
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77225,
+      "stars": 77234,
       "pushedAt": "2026-12-17T11:42:59Z",
       "openIssues": 10,
       "openIssuesUnlinked": 7,
-      "openPullRequests": 41,
-      "openPullRequestsNonBot": 21
+      "openPullRequests": 43,
+      "openPullRequestsNonBot": 23
     },
     {
       "name": "nest-cli",
@@ -532,8 +532,8 @@
       "pushedAt": "2026-12-17T07:37:42Z",
       "openIssues": 4,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 19,
-      "openPullRequestsNonBot": 11
+      "openPullRequests": 20,
+      "openPullRequestsNonBot": 12
     },
     {
       "name": "nestjs.com",
@@ -610,8 +610,8 @@
       "pushedAt": "2026-12-17T06:02:25Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 5,
-      "openPullRequestsNonBot": 0
+      "openPullRequests": 6,
+      "openPullRequestsNonBot": 1
     },
     {
       "name": "schedule",
@@ -636,8 +636,8 @@
       "pushedAt": "2026-12-17T07:37:35Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 5,
-      "openPullRequestsNonBot": 2
+      "openPullRequests": 6,
+      "openPullRequestsNonBot": 3
     },
     {
       "name": "serve-static",

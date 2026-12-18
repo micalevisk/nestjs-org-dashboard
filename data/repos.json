@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-17T22:50:46Z",
+  "generatedAt": "2026-12-18T02:25:19Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -22,10 +22,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 21,
-      "pushedAt": "2026-12-17T11:44:40Z",
+      "pushedAt": "2026-12-18T00:38:27Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 4,
+      "openPullRequests": 5,
       "openPullRequestsNonBot": 1
     },
     {
@@ -412,10 +412,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 6,
-      "pushedAt": "2026-12-17T13:09:27Z",
+      "pushedAt": "2026-12-18T01:47:28Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 4,
+      "openPullRequests": 5,
       "openPullRequestsNonBot": 0
     },
     {
@@ -490,10 +490,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 20,
-      "pushedAt": "2026-12-17T13:05:21Z",
+      "pushedAt": "2026-12-18T01:44:53Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 1,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 1
     },
     {
@@ -515,7 +515,7 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77237,
+      "stars": 77240,
       "pushedAt": "2026-12-17T19:05:07Z",
       "openIssues": 10,
       "openIssuesUnlinked": 7,
@@ -594,7 +594,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 19,
-      "pushedAt": "2026-12-17T11:46:53Z",
+      "pushedAt": "2026-12-18T00:36:41Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 3,
@@ -698,10 +698,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1909,
-      "pushedAt": "2026-12-17T13:07:37Z",
+      "pushedAt": "2026-12-18T01:46:20Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 11,
+      "openPullRequests": 10,
       "openPullRequestsNonBot": 5
     },
     {

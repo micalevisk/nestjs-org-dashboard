@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-18T16:18:28Z",
+  "generatedAt": "2026-12-18T21:11:21Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -25,8 +25,8 @@
       "pushedAt": "2026-12-18T07:42:06Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 6,
-      "openPullRequestsNonBot": 0
+      "openPullRequests": 7,
+      "openPullRequestsNonBot": 1
     },
     {
       "name": "authentication",
@@ -64,8 +64,8 @@
       "pushedAt": "2026-12-14T17:45:14Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 8,
-      "openPullRequestsNonBot": 8
+      "openPullRequests": 6,
+      "openPullRequestsNonBot": 6
     },
     {
       "name": "bull",
@@ -77,8 +77,8 @@
       "pushedAt": "2026-12-18T06:09:00Z",
       "openIssues": 4,
       "openIssuesUnlinked": 3,
-      "openPullRequests": 4,
-      "openPullRequestsNonBot": 1
+      "openPullRequests": 5,
+      "openPullRequestsNonBot": 2
     },
     {
       "name": "cache-manager",
@@ -129,8 +129,8 @@
       "pushedAt": "2026-12-18T06:12:33Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 3,
-      "openPullRequestsNonBot": 1
+      "openPullRequests": 4,
+      "openPullRequestsNonBot": 2
     },
     {
       "name": "docs.nestjs.com",
@@ -385,7 +385,7 @@
       "description": "GraphQL (TypeScript) module for Nest framework (node.js) 🍷",
       "isArchived": false,
       "isFork": false,
-      "stars": 1554,
+      "stars": 1555,
       "pushedAt": "2026-12-18T06:07:51Z",
       "openIssues": 4,
       "openIssuesUnlinked": 2,
@@ -515,7 +515,7 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77264,
+      "stars": 77273,
       "pushedAt": "2026-12-18T08:18:36Z",
       "openIssues": 10,
       "openIssuesUnlinked": 7,

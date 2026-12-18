@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-18T02:25:19Z",
+  "generatedAt": "2026-12-18T09:43:32Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -21,12 +21,12 @@
       "description": "AI module for Nest framework (node.js) 🧠",
       "isArchived": false,
       "isFork": false,
-      "stars": 21,
-      "pushedAt": "2026-12-18T00:38:27Z",
+      "stars": 22,
+      "pushedAt": "2026-12-18T07:42:06Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 5,
-      "openPullRequestsNonBot": 1
+      "openPullRequests": 6,
+      "openPullRequestsNonBot": 0
     },
     {
       "name": "authentication",
@@ -35,7 +35,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 21,
-      "pushedAt": "2026-12-17T22:42:09Z",
+      "pushedAt": "2026-12-18T07:58:17Z",
       "openIssues": 2,
       "openIssuesUnlinked": 0,
       "openPullRequests": 10,
@@ -48,7 +48,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 10,
-      "pushedAt": "2026-12-17T22:43:16Z",
+      "pushedAt": "2026-12-18T06:11:54Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 5,
@@ -60,12 +60,12 @@
       "description": "A curated list of awesome things related to NestJS 😎",
       "isArchived": false,
       "isFork": false,
-      "stars": 13223,
+      "stars": 13224,
       "pushedAt": "2026-12-14T17:45:14Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 7,
-      "openPullRequestsNonBot": 7
+      "openPullRequests": 8,
+      "openPullRequestsNonBot": 8
     },
     {
       "name": "bull",
@@ -74,10 +74,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 713,
-      "pushedAt": "2026-12-17T22:40:26Z",
+      "pushedAt": "2026-12-18T06:09:00Z",
       "openIssues": 4,
       "openIssuesUnlinked": 3,
-      "openPullRequests": 5,
+      "openPullRequests": 4,
       "openPullRequestsNonBot": 1
     },
     {
@@ -87,10 +87,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 170,
-      "pushedAt": "2026-12-17T22:39:26Z",
+      "pushedAt": "2026-12-18T06:11:08Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 4,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 0
     },
     {
@@ -100,10 +100,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 594,
-      "pushedAt": "2026-12-17T22:29:42Z",
+      "pushedAt": "2026-12-18T06:13:28Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 4,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 1
     },
     {
@@ -126,10 +126,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 949,
-      "pushedAt": "2026-12-17T22:40:40Z",
+      "pushedAt": "2026-12-18T06:12:33Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 4,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 1
     },
     {
@@ -139,7 +139,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1374,
-      "pushedAt": "2026-12-17T20:29:29Z",
+      "pushedAt": "2026-12-18T09:33:17Z",
       "openIssues": 5,
       "openIssuesUnlinked": 2,
       "openPullRequests": 23,
@@ -152,10 +152,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 25,
-      "pushedAt": "2026-12-17T22:31:33Z",
+      "pushedAt": "2026-12-18T06:10:25Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 2,
+      "openPullRequests": 1,
       "openPullRequestsNonBot": 0
     },
     {
@@ -165,10 +165,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 415,
-      "pushedAt": "2026-12-17T22:33:44Z",
+      "pushedAt": "2026-12-18T06:19:17Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 4,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 0
     },
     {
@@ -178,11 +178,11 @@
       "isArchived": false,
       "isFork": false,
       "stars": 250,
-      "pushedAt": "2026-12-17T22:40:49Z",
+      "pushedAt": "2026-12-18T07:50:56Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 2,
-      "openPullRequestsNonBot": 0
+      "openPullRequestsNonBot": 1
     },
     {
       "name": "example-ai-chat-backend",
@@ -191,7 +191,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1,
-      "pushedAt": "2026-12-17T22:40:45Z",
+      "pushedAt": "2026-12-18T06:11:03Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 10,
@@ -256,7 +256,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1,
-      "pushedAt": "2026-12-16T23:54:15Z",
+      "pushedAt": "2026-12-18T06:15:10Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 8,
@@ -269,7 +269,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1,
-      "pushedAt": "2026-12-16T23:46:24Z",
+      "pushedAt": "2026-12-18T06:11:13Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 10,
@@ -308,7 +308,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1,
-      "pushedAt": "2026-12-16T23:43:06Z",
+      "pushedAt": "2026-12-18T06:08:50Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 8,
@@ -386,7 +386,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1554,
-      "pushedAt": "2026-12-17T22:29:18Z",
+      "pushedAt": "2026-12-18T06:07:51Z",
       "openIssues": 4,
       "openIssuesUnlinked": 2,
       "openPullRequests": 13,
@@ -399,10 +399,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 11,
-      "pushedAt": "2026-12-17T22:39:00Z",
+      "pushedAt": "2026-12-18T06:10:29Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 1,
+      "openPullRequests": 0,
       "openPullRequestsNonBot": 0
     },
     {
@@ -425,7 +425,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 7,
-      "pushedAt": "2026-12-17T22:41:27Z",
+      "pushedAt": "2026-12-18T06:09:14Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 4,
@@ -438,10 +438,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 687,
-      "pushedAt": "2026-12-17T22:42:57Z",
+      "pushedAt": "2026-12-18T06:15:27Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 3,
+      "openPullRequests": 2,
       "openPullRequestsNonBot": 0
     },
     {
@@ -451,11 +451,11 @@
       "isArchived": false,
       "isFork": false,
       "stars": 14,
-      "pushedAt": "2026-12-17T22:31:09Z",
-      "openIssues": 2,
+      "pushedAt": "2026-12-18T07:51:08Z",
+      "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 5,
-      "openPullRequestsNonBot": 1
+      "openPullRequests": 3,
+      "openPullRequestsNonBot": 0
     },
     {
       "name": "mail",
@@ -464,7 +464,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 11,
-      "pushedAt": "2026-12-17T20:22:58Z",
+      "pushedAt": "2026-12-18T03:45:29Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 1,
@@ -477,10 +477,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 445,
-      "pushedAt": "2026-12-17T22:37:08Z",
+      "pushedAt": "2026-12-18T06:13:25Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 3,
+      "openPullRequests": 2,
       "openPullRequestsNonBot": 1
     },
     {
@@ -489,12 +489,12 @@
       "description": "An MCP module for NestJS (Node.js) 🤖",
       "isArchived": false,
       "isFork": false,
-      "stars": 20,
-      "pushedAt": "2026-12-18T01:44:53Z",
+      "stars": 21,
+      "pushedAt": "2026-12-18T07:41:49Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
       "openPullRequests": 3,
-      "openPullRequestsNonBot": 1
+      "openPullRequestsNonBot": 0
     },
     {
       "name": "mongoose",
@@ -503,10 +503,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 576,
-      "pushedAt": "2026-12-17T22:37:31Z",
+      "pushedAt": "2026-12-18T06:14:41Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 3,
+      "openPullRequests": 2,
       "openPullRequestsNonBot": 0
     },
     {
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77240,
-      "pushedAt": "2026-12-17T19:05:07Z",
+      "stars": 77252,
+      "pushedAt": "2026-12-18T08:18:36Z",
       "openIssues": 10,
       "openIssuesUnlinked": 7,
-      "openPullRequests": 42,
-      "openPullRequestsNonBot": 22
+      "openPullRequests": 41,
+      "openPullRequestsNonBot": 21
     },
     {
       "name": "nest-cli",
@@ -528,11 +528,11 @@
       "description": "CLI tool for Nest applications 🍹 ",
       "isArchived": false,
       "isFork": false,
-      "stars": 2211,
-      "pushedAt": "2026-12-17T20:22:17Z",
+      "stars": 2212,
+      "pushedAt": "2026-12-18T03:45:34Z",
       "openIssues": 4,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 12,
+      "openPullRequests": 13,
       "openPullRequestsNonBot": 4
     },
     {
@@ -546,6 +546,19 @@
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 14,
+      "openPullRequestsNonBot": 0
+    },
+    {
+      "name": "observe-action",
+      "url": "https://github.com/nestjs/observe-action",
+      "description": "A GitHub Action that comments on a pull request with what the code it changes does in production, from NestJS Observe",
+      "isArchived": false,
+      "isFork": false,
+      "stars": 0,
+      "pushedAt": "2026-12-18T09:03:42Z",
+      "openIssues": 0,
+      "openIssuesUnlinked": 0,
+      "openPullRequests": 1,
       "openPullRequestsNonBot": 0
     },
     {
@@ -581,7 +594,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2,
-      "pushedAt": "2026-12-17T09:01:45Z",
+      "pushedAt": "2026-12-18T08:45:17Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 1,
@@ -607,10 +620,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 562,
-      "pushedAt": "2026-12-17T22:17:12Z",
+      "pushedAt": "2026-12-18T06:06:17Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 3,
+      "openPullRequests": 2,
       "openPullRequestsNonBot": 1
     },
     {
@@ -620,10 +633,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 17,
-      "pushedAt": "2026-12-17T20:12:35Z",
+      "pushedAt": "2026-12-18T03:45:30Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 4,
+      "openPullRequests": 5,
       "openPullRequestsNonBot": 0
     },
     {
@@ -633,10 +646,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 430,
-      "pushedAt": "2026-12-17T22:37:04Z",
+      "pushedAt": "2026-12-18T07:51:02Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 5,
+      "openPullRequests": 4,
       "openPullRequestsNonBot": 1
     },
     {
@@ -646,7 +659,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 434,
-      "pushedAt": "2026-12-17T20:08:45Z",
+      "pushedAt": "2026-12-18T03:44:11Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
       "openPullRequests": 5,
@@ -659,11 +672,11 @@
       "isArchived": false,
       "isFork": false,
       "stars": 516,
-      "pushedAt": "2026-12-17T22:35:30Z",
+      "pushedAt": "2026-12-18T06:14:37Z",
       "openIssues": 2,
       "openIssuesUnlinked": 0,
       "openPullRequests": 6,
-      "openPullRequestsNonBot": 2
+      "openPullRequestsNonBot": 3
     },
     {
       "name": "storage",
@@ -672,10 +685,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 16,
-      "pushedAt": "2026-12-17T22:39:08Z",
+      "pushedAt": "2026-12-18T06:11:09Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 2,
+      "openPullRequests": 1,
       "openPullRequestsNonBot": 0
     },
     {
@@ -685,10 +698,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1,
-      "pushedAt": "2026-12-17T22:33:44Z",
+      "pushedAt": "2026-12-18T06:09:51Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 3,
+      "openPullRequests": 2,
       "openPullRequestsNonBot": 0
     },
     {
@@ -711,10 +724,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 746,
-      "pushedAt": "2026-12-17T22:34:37Z",
+      "pushedAt": "2026-12-18T06:14:45Z",
       "openIssues": 7,
       "openIssuesUnlinked": 5,
-      "openPullRequests": 4,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 1
     },
     {
@@ -725,7 +738,7 @@
       "isFork": false,
       "stars": 715,
       "pushedAt": "2026-12-17T22:37:09Z",
-      "openIssues": 4,
+      "openIssues": 3,
       "openIssuesUnlinked": 1,
       "openPullRequests": 23,
       "openPullRequestsNonBot": 8
@@ -737,10 +750,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2172,
-      "pushedAt": "2026-12-17T22:31:12Z",
+      "pushedAt": "2026-12-18T06:08:30Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 4,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 1
     },
     {
@@ -763,7 +776,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 7,
-      "pushedAt": "2026-12-17T20:10:34Z",
+      "pushedAt": "2026-12-18T03:46:49Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 2,
@@ -776,10 +789,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 11,
-      "pushedAt": "2026-12-17T22:37:26Z",
+      "pushedAt": "2026-12-18T06:09:32Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 2,
+      "openPullRequests": 1,
       "openPullRequestsNonBot": 0
     }
   ]

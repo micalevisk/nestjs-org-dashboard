@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-19T18:29:24Z",
+  "generatedAt": "2026-12-19T22:13:38Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -22,10 +22,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 23,
-      "pushedAt": "2026-12-19T16:01:58Z",
+      "pushedAt": "2026-12-19T19:46:32Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 3,
+      "openPullRequests": 2,
       "openPullRequestsNonBot": 1
     },
     {
@@ -36,8 +36,8 @@
       "isFork": false,
       "stars": 21,
       "pushedAt": "2026-12-19T11:53:39Z",
-      "openIssues": 2,
-      "openIssuesUnlinked": 0,
+      "openIssues": 3,
+      "openIssuesUnlinked": 1,
       "openPullRequests": 8,
       "openPullRequestsNonBot": 2
     },
@@ -61,7 +61,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 13226,
-      "pushedAt": "2026-12-19T12:45:12Z",
+      "pushedAt": "2026-12-19T19:36:14Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 6,
@@ -74,10 +74,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 713,
-      "pushedAt": "2026-12-19T15:55:05Z",
+      "pushedAt": "2026-12-19T19:49:24Z",
       "openIssues": 4,
       "openIssuesUnlinked": 3,
-      "openPullRequests": 6,
+      "openPullRequests": 5,
       "openPullRequestsNonBot": 2
     },
     {
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77288,
+      "stars": 77292,
       "pushedAt": "2026-12-18T22:47:49Z",
       "openIssues": 11,
       "openIssuesUnlinked": 8,
-      "openPullRequests": 45,
-      "openPullRequestsNonBot": 25
+      "openPullRequests": 47,
+      "openPullRequestsNonBot": 27
     },
     {
       "name": "nest-cli",
@@ -531,9 +531,9 @@
       "stars": 2212,
       "pushedAt": "2026-12-19T07:51:32Z",
       "openIssues": 7,
-      "openIssuesUnlinked": 5,
-      "openPullRequests": 16,
-      "openPullRequestsNonBot": 6
+      "openIssuesUnlinked": 4,
+      "openPullRequests": 18,
+      "openPullRequestsNonBot": 8
     },
     {
       "name": "nestjs.com",

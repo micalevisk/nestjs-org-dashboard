@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-19T22:13:38Z",
+  "generatedAt": "2026-12-20T01:04:13Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -22,10 +22,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 23,
-      "pushedAt": "2026-12-19T19:46:32Z",
+      "pushedAt": "2026-12-19T23:36:12Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 2,
+      "openPullRequests": 1,
       "openPullRequestsNonBot": 1
     },
     {
@@ -515,7 +515,7 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77292,
+      "stars": 77294,
       "pushedAt": "2026-12-18T22:47:49Z",
       "openIssues": 11,
       "openIssuesUnlinked": 8,
@@ -532,8 +532,8 @@
       "pushedAt": "2026-12-19T07:51:32Z",
       "openIssues": 7,
       "openIssuesUnlinked": 4,
-      "openPullRequests": 18,
-      "openPullRequestsNonBot": 8
+      "openPullRequests": 21,
+      "openPullRequestsNonBot": 11
     },
     {
       "name": "nestjs.com",
@@ -554,7 +554,7 @@
       "description": "A GitHub Action that comments on a pull request with what the code it changes does in production, from NestJS Observe",
       "isArchived": false,
       "isFork": false,
-      "stars": 0,
+      "stars": 1,
       "pushedAt": "2026-12-18T09:03:42Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
@@ -593,7 +593,7 @@
       "description": "Production numbers above the methods of your NestJS code, from NestJS Observe",
       "isArchived": false,
       "isFork": false,
-      "stars": 2,
+      "stars": 3,
       "pushedAt": "2026-12-18T08:45:17Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
@@ -646,7 +646,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 430,
-      "pushedAt": "2026-12-19T04:53:06Z",
+      "pushedAt": "2026-12-19T23:35:33Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 4,
@@ -711,10 +711,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1909,
-      "pushedAt": "2026-12-19T07:53:03Z",
+      "pushedAt": "2026-12-19T23:31:09Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 10,
+      "openPullRequests": 11,
       "openPullRequestsNonBot": 5
     },
     {
@@ -724,10 +724,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 746,
-      "pushedAt": "2026-12-19T11:51:26Z",
+      "pushedAt": "2026-12-19T23:32:30Z",
       "openIssues": 7,
       "openIssuesUnlinked": 5,
-      "openPullRequests": 1,
+      "openPullRequests": 2,
       "openPullRequestsNonBot": 1
     },
     {

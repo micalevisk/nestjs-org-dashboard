@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-20T06:27:52Z",
+  "generatedAt": "2026-12-20T13:26:31Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -60,7 +60,7 @@
       "description": "A curated list of awesome things related to NestJS 😎",
       "isArchived": false,
       "isFork": false,
-      "stars": 13226,
+      "stars": 13225,
       "pushedAt": "2026-12-19T19:36:14Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -177,7 +177,7 @@
       "description": "Event Emitter module for Nest framework (node.js) 🦋",
       "isArchived": false,
       "isFork": false,
-      "stars": 250,
+      "stars": 251,
       "pushedAt": "2026-12-19T04:51:55Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -320,7 +320,7 @@
       "description": "A multi-tenant SaaS backend in Node.js with NestJS: organizations, roles, invitations, tenant-scoped data, an audit log. The finished app of the NestJS tutorial.",
       "isArchived": false,
       "isFork": false,
-      "stars": 2,
+      "stars": 3,
       "pushedAt": "2026-12-18T22:17:33Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
@@ -389,8 +389,8 @@
       "pushedAt": "2026-12-18T22:34:30Z",
       "openIssues": 4,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 13,
-      "openPullRequestsNonBot": 2
+      "openPullRequests": 14,
+      "openPullRequestsNonBot": 3
     },
     {
       "name": "http-client",
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77293,
+      "stars": 77297,
       "pushedAt": "2026-12-18T22:47:49Z",
       "openIssues": 11,
       "openIssuesUnlinked": 8,
-      "openPullRequests": 47,
-      "openPullRequestsNonBot": 27
+      "openPullRequests": 50,
+      "openPullRequestsNonBot": 30
     },
     {
       "name": "nest-cli",
@@ -660,8 +660,8 @@
       "isFork": false,
       "stars": 434,
       "pushedAt": "2026-12-18T12:55:42Z",
-      "openIssues": 2,
-      "openIssuesUnlinked": 1,
+      "openIssues": 3,
+      "openIssuesUnlinked": 2,
       "openPullRequests": 6,
       "openPullRequestsNonBot": 3
     },
@@ -737,7 +737,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 715,
-      "pushedAt": "2026-12-20T03:43:28Z",
+      "pushedAt": "2026-12-20T11:31:35Z",
       "openIssues": 3,
       "openIssuesUnlinked": 1,
       "openPullRequests": 23,

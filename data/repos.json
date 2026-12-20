@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-20T18:29:56Z",
+  "generatedAt": "2026-12-20T22:28:34Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -398,7 +398,7 @@
       "description": "HTTP client module for Nest framework (node.js) 🔗",
       "isArchived": false,
       "isFork": false,
-      "stars": 11,
+      "stars": 12,
       "pushedAt": "2026-12-20T15:48:09Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -515,7 +515,7 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77298,
+      "stars": 77300,
       "pushedAt": "2026-12-18T22:47:49Z",
       "openIssues": 11,
       "openIssuesUnlinked": 8,

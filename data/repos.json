@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-20T22:28:34Z",
+  "generatedAt": "2026-12-21T02:13:00Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -61,7 +61,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 13226,
-      "pushedAt": "2026-12-19T19:36:14Z",
+      "pushedAt": "2026-12-20T22:39:17Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 6,
@@ -515,7 +515,7 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77300,
+      "stars": 77304,
       "pushedAt": "2026-12-18T22:47:49Z",
       "openIssues": 11,
       "openIssuesUnlinked": 8,

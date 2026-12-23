@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-22T22:03:28Z",
+  "generatedAt": "2026-12-23T02:28:08Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -8,7 +8,7 @@
       "description": "Agent skills for Nest framework (node.js) 🕵️‍♂️",
       "isArchived": false,
       "isFork": false,
-      "stars": 191,
+      "stars": 192,
       "pushedAt": "2026-12-09T07:17:50Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
@@ -60,7 +60,7 @@
       "description": "A curated list of awesome things related to NestJS 😎",
       "isArchived": false,
       "isFork": false,
-      "stars": 13225,
+      "stars": 13226,
       "pushedAt": "2026-12-21T12:02:01Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -74,10 +74,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 713,
-      "pushedAt": "2026-12-22T13:10:06Z",
+      "pushedAt": "2026-12-22T23:47:54Z",
       "openIssues": 4,
       "openIssuesUnlinked": 3,
-      "openPullRequests": 7,
+      "openPullRequests": 8,
       "openPullRequestsNonBot": 1
     },
     {
@@ -386,10 +386,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1555,
-      "pushedAt": "2026-12-22T12:59:30Z",
+      "pushedAt": "2026-12-22T23:42:43Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 13,
+      "openPullRequests": 14,
       "openPullRequestsNonBot": 1
     },
     {
@@ -506,8 +506,8 @@
       "pushedAt": "2026-12-22T13:09:51Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 3,
-      "openPullRequestsNonBot": 0
+      "openPullRequests": 5,
+      "openPullRequestsNonBot": 2
     },
     {
       "name": "nest",
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77351,
+      "stars": 77353,
       "pushedAt": "2026-12-22T13:34:49Z",
       "openIssues": 10,
-      "openIssuesUnlinked": 7,
-      "openPullRequests": 44,
-      "openPullRequestsNonBot": 22
+      "openIssuesUnlinked": 6,
+      "openPullRequests": 47,
+      "openPullRequestsNonBot": 25
     },
     {
       "name": "nest-cli",

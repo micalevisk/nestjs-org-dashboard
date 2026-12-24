@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-24T18:49:27Z",
+  "generatedAt": "2026-12-24T23:30:14Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77415,
+      "stars": 77421,
       "pushedAt": "2026-12-24T17:58:25Z",
       "openIssues": 12,
       "openIssuesUnlinked": 8,
-      "openPullRequests": 50,
-      "openPullRequestsNonBot": 25
+      "openPullRequests": 53,
+      "openPullRequestsNonBot": 28
     },
     {
       "name": "nest-cli",
@@ -607,10 +607,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 19,
-      "pushedAt": "2026-12-24T14:35:44Z",
+      "pushedAt": "2026-12-24T21:02:08Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 4,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 0
     },
     {
@@ -711,10 +711,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1912,
-      "pushedAt": "2026-12-24T14:40:00Z",
+      "pushedAt": "2026-12-24T21:03:41Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 15,
+      "openPullRequests": 14,
       "openPullRequestsNonBot": 8
     },
     {
@@ -737,7 +737,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 716,
-      "pushedAt": "2026-12-24T14:37:01Z",
+      "pushedAt": "2026-12-24T21:02:15Z",
       "openIssues": 3,
       "openIssuesUnlinked": 1,
       "openPullRequests": 22,
@@ -776,10 +776,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 7,
-      "pushedAt": "2026-12-24T14:40:58Z",
+      "pushedAt": "2026-12-24T21:00:24Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 6,
+      "openPullRequests": 5,
       "openPullRequestsNonBot": 1
     },
     {
@@ -789,10 +789,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 12,
-      "pushedAt": "2026-12-24T14:42:27Z",
+      "pushedAt": "2026-12-24T21:00:15Z",
       "openIssues": 2,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 6,
+      "openPullRequests": 5,
       "openPullRequestsNonBot": 1
     }
   ]

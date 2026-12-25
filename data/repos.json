@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-25T13:57:11Z",
+  "generatedAt": "2026-12-25T19:54:00Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -8,7 +8,7 @@
       "description": "Agent skills for Nest framework (node.js) 🕵️‍♂️",
       "isArchived": false,
       "isFork": false,
-      "stars": 195,
+      "stars": 196,
       "pushedAt": "2026-12-09T07:17:50Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
@@ -22,10 +22,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 23,
-      "pushedAt": "2026-12-25T08:45:53Z",
+      "pushedAt": "2026-12-25T16:19:20Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 5,
+      "openPullRequests": 4,
       "openPullRequestsNonBot": 3
     },
     {
@@ -74,10 +74,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 713,
-      "pushedAt": "2026-12-24T01:11:21Z",
+      "pushedAt": "2026-12-25T16:21:05Z",
       "openIssues": 4,
       "openIssuesUnlinked": 3,
-      "openPullRequests": 7,
+      "openPullRequests": 8,
       "openPullRequestsNonBot": 1
     },
     {
@@ -519,8 +519,8 @@
       "pushedAt": "2026-12-25T08:49:26Z",
       "openIssues": 14,
       "openIssuesUnlinked": 10,
-      "openPullRequests": 63,
-      "openPullRequestsNonBot": 38
+      "openPullRequests": 67,
+      "openPullRequestsNonBot": 42
     },
     {
       "name": "nest-cli",

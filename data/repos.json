@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-24T23:30:14Z",
+  "generatedAt": "2026-12-25T06:12:57Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -22,11 +22,11 @@
       "isArchived": false,
       "isFork": false,
       "stars": 23,
-      "pushedAt": "2026-12-24T18:00:06Z",
+      "pushedAt": "2026-12-25T00:46:56Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
       "openPullRequests": 6,
-      "openPullRequestsNonBot": 2
+      "openPullRequestsNonBot": 3
     },
     {
       "name": "authentication",
@@ -35,10 +35,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 21,
-      "pushedAt": "2026-12-24T18:00:45Z",
+      "pushedAt": "2026-12-25T00:45:27Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 9,
+      "openPullRequests": 8,
       "openPullRequestsNonBot": 2
     },
     {
@@ -60,7 +60,7 @@
       "description": "A curated list of awesome things related to NestJS 😎",
       "isArchived": false,
       "isFork": false,
-      "stars": 13227,
+      "stars": 13228,
       "pushedAt": "2026-12-21T12:02:01Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -73,7 +73,7 @@
       "description": "Bull module for Nest framework (node.js) :cow: ",
       "isArchived": false,
       "isFork": false,
-      "stars": 712,
+      "stars": 713,
       "pushedAt": "2026-12-24T01:11:21Z",
       "openIssues": 4,
       "openIssuesUnlinked": 3,
@@ -99,7 +99,7 @@
       "description": "Configuration module for Nest framework (node.js) 🍓",
       "isArchived": false,
       "isFork": false,
-      "stars": 594,
+      "stars": 595,
       "pushedAt": "2026-12-24T17:58:09Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
@@ -142,8 +142,8 @@
       "pushedAt": "2026-12-23T23:43:39Z",
       "openIssues": 5,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 30,
-      "openPullRequestsNonBot": 21
+      "openPullRequests": 32,
+      "openPullRequestsNonBot": 23
     },
     {
       "name": "drizzle",
@@ -177,7 +177,7 @@
       "description": "Event Emitter module for Nest framework (node.js) 🦋",
       "isArchived": false,
       "isFork": false,
-      "stars": 251,
+      "stars": 252,
       "pushedAt": "2026-12-24T18:00:39Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -437,7 +437,7 @@
       "description": "JWT utilities module based on the jsonwebtoken package 🔓",
       "isArchived": false,
       "isFork": false,
-      "stars": 687,
+      "stars": 688,
       "pushedAt": "2026-12-23T14:39:53Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -490,10 +490,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 21,
-      "pushedAt": "2026-12-24T17:59:31Z",
+      "pushedAt": "2026-12-25T00:47:18Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 3,
+      "openPullRequests": 2,
       "openPullRequestsNonBot": 2
     },
     {
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77421,
+      "stars": 77435,
       "pushedAt": "2026-12-24T17:58:25Z",
-      "openIssues": 12,
-      "openIssuesUnlinked": 8,
-      "openPullRequests": 53,
-      "openPullRequestsNonBot": 28
+      "openIssues": 14,
+      "openIssuesUnlinked": 10,
+      "openPullRequests": 57,
+      "openPullRequestsNonBot": 32
     },
     {
       "name": "nest-cli",
@@ -529,11 +529,11 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2213,
-      "pushedAt": "2026-12-24T15:52:04Z",
+      "pushedAt": "2026-12-25T04:56:12Z",
       "openIssues": 3,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 16,
-      "openPullRequestsNonBot": 7
+      "openPullRequests": 17,
+      "openPullRequestsNonBot": 8
     },
     {
       "name": "nestjs.com",
@@ -542,7 +542,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 190,
-      "pushedAt": "2026-12-21T20:06:42Z",
+      "pushedAt": "2026-12-25T04:56:14Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 14,
@@ -645,7 +645,7 @@
       "description": "Schedule module for Nest framework (node.js) ⏰",
       "isArchived": false,
       "isFork": false,
-      "stars": 431,
+      "stars": 432,
       "pushedAt": "2026-12-24T17:55:48Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -658,7 +658,7 @@
       "description": "Nest architecture element generation based on Angular schematics 🎬",
       "isArchived": false,
       "isFork": false,
-      "stars": 434,
+      "stars": 435,
       "pushedAt": "2026-12-24T17:57:22Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
@@ -710,12 +710,12 @@
       "description": "OpenAPI (Swagger) module for Nest framework (node.js) :earth_americas:",
       "isArchived": false,
       "isFork": false,
-      "stars": 1912,
+      "stars": 1913,
       "pushedAt": "2026-12-24T21:03:41Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 14,
-      "openPullRequestsNonBot": 8
+      "openPullRequests": 15,
+      "openPullRequestsNonBot": 9
     },
     {
       "name": "terminus",
@@ -736,7 +736,7 @@
       "description": "A rate limiting module for NestJS to work with Fastify, Express, GQL, Websockets, and RPC 🧭 ",
       "isArchived": false,
       "isFork": false,
-      "stars": 716,
+      "stars": 717,
       "pushedAt": "2026-12-24T21:02:15Z",
       "openIssues": 3,
       "openIssuesUnlinked": 1,
@@ -749,7 +749,7 @@
       "description": "TypeORM module for Nest framework (node.js)  🍇",
       "isArchived": false,
       "isFork": false,
-      "stars": 2174,
+      "stars": 2175,
       "pushedAt": "2026-12-23T14:15:31Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -776,10 +776,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 7,
-      "pushedAt": "2026-12-24T21:00:24Z",
+      "pushedAt": "2026-12-25T04:54:40Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 5,
+      "openPullRequests": 4,
       "openPullRequestsNonBot": 1
     },
     {
@@ -789,10 +789,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 12,
-      "pushedAt": "2026-12-24T21:00:15Z",
+      "pushedAt": "2026-12-25T04:58:07Z",
       "openIssues": 2,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 5,
+      "openPullRequests": 4,
       "openPullRequestsNonBot": 1
     }
   ]

@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-25T19:54:00Z",
+  "generatedAt": "2026-12-26T00:07:02Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -113,7 +113,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 130,
-      "pushedAt": "2026-12-17T22:28:13Z",
+      "pushedAt": "2026-12-25T22:35:36Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
       "openPullRequests": 15,
@@ -152,10 +152,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 25,
-      "pushedAt": "2026-12-19T04:56:44Z",
+      "pushedAt": "2026-12-25T22:36:42Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 1,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 0
     },
     {
@@ -217,7 +217,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2,
-      "pushedAt": "2026-12-18T22:32:28Z",
+      "pushedAt": "2026-12-25T22:35:32Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 10,
@@ -282,7 +282,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1,
-      "pushedAt": "2026-12-18T22:45:33Z",
+      "pushedAt": "2026-12-25T22:37:04Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 10,
@@ -295,7 +295,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2,
-      "pushedAt": "2026-12-18T22:32:16Z",
+      "pushedAt": "2026-12-25T22:35:42Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 10,
@@ -334,7 +334,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1,
-      "pushedAt": "2026-12-19T01:37:41Z",
+      "pushedAt": "2026-12-25T22:34:58Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 10,
@@ -373,7 +373,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 4,
-      "pushedAt": "2026-12-18T22:17:33Z",
+      "pushedAt": "2026-12-25T22:37:25Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 10,
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77443,
+      "stars": 77445,
       "pushedAt": "2026-12-25T08:49:26Z",
       "openIssues": 14,
       "openIssuesUnlinked": 10,
-      "openPullRequests": 67,
-      "openPullRequestsNonBot": 42
+      "openPullRequests": 68,
+      "openPullRequestsNonBot": 43
     },
     {
       "name": "nest-cli",
@@ -714,8 +714,8 @@
       "pushedAt": "2026-12-24T21:03:41Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 15,
-      "openPullRequestsNonBot": 9
+      "openPullRequests": 16,
+      "openPullRequestsNonBot": 10
     },
     {
       "name": "terminus",
@@ -724,10 +724,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 746,
-      "pushedAt": "2026-12-20T03:45:58Z",
+      "pushedAt": "2026-12-25T22:37:08Z",
       "openIssues": 7,
       "openIssuesUnlinked": 5,
-      "openPullRequests": 1,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 1
     },
     {

@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-26T18:12:13Z",
+  "generatedAt": "2026-12-26T21:56:17Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -60,7 +60,7 @@
       "description": "A curated list of awesome things related to NestJS 😎",
       "isArchived": false,
       "isFork": false,
-      "stars": 13229,
+      "stars": 13228,
       "pushedAt": "2026-12-21T12:02:01Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -125,7 +125,7 @@
       "description": "A lightweight CQRS module for Nest framework (node.js) :balloon:",
       "isArchived": false,
       "isFork": false,
-      "stars": 950,
+      "stars": 951,
       "pushedAt": "2026-12-24T17:59:25Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
@@ -152,10 +152,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 25,
-      "pushedAt": "2026-12-26T16:27:44Z",
+      "pushedAt": "2026-12-26T19:54:43Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 4,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 0
     },
     {
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77474,
+      "stars": 77488,
       "pushedAt": "2026-12-25T08:49:26Z",
-      "openIssues": 14,
+      "openIssues": 15,
       "openIssuesUnlinked": 10,
-      "openPullRequests": 75,
-      "openPullRequestsNonBot": 50
+      "openPullRequests": 79,
+      "openPullRequestsNonBot": 54
     },
     {
       "name": "nest-cli",
@@ -724,10 +724,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 746,
-      "pushedAt": "2026-12-26T16:25:43Z",
+      "pushedAt": "2026-12-26T19:56:08Z",
       "openIssues": 7,
       "openIssuesUnlinked": 5,
-      "openPullRequests": 10,
+      "openPullRequests": 11,
       "openPullRequestsNonBot": 1
     },
     {

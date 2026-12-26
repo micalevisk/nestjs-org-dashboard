@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-26T13:15:22Z",
+  "generatedAt": "2026-12-26T18:12:13Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -8,7 +8,7 @@
       "description": "Agent skills for Nest framework (node.js) 🕵️‍♂️",
       "isArchived": false,
       "isFork": false,
-      "stars": 196,
+      "stars": 197,
       "pushedAt": "2026-12-09T07:17:50Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
@@ -142,8 +142,8 @@
       "pushedAt": "2026-12-23T23:43:39Z",
       "openIssues": 5,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 32,
-      "openPullRequestsNonBot": 23
+      "openPullRequests": 36,
+      "openPullRequestsNonBot": 27
     },
     {
       "name": "drizzle",
@@ -152,7 +152,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 25,
-      "pushedAt": "2026-12-26T08:39:16Z",
+      "pushedAt": "2026-12-26T16:27:44Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 4,
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77464,
+      "stars": 77474,
       "pushedAt": "2026-12-25T08:49:26Z",
       "openIssues": 14,
       "openIssuesUnlinked": 10,
-      "openPullRequests": 72,
-      "openPullRequestsNonBot": 47
+      "openPullRequests": 75,
+      "openPullRequestsNonBot": 50
     },
     {
       "name": "nest-cli",
@@ -529,7 +529,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2213,
-      "pushedAt": "2026-12-26T04:37:53Z",
+      "pushedAt": "2026-12-26T16:25:03Z",
       "openIssues": 4,
       "openIssuesUnlinked": 1,
       "openPullRequests": 18,
@@ -660,8 +660,8 @@
       "isFork": false,
       "stars": 436,
       "pushedAt": "2026-12-24T17:57:22Z",
-      "openIssues": 2,
-      "openIssuesUnlinked": 1,
+      "openIssues": 3,
+      "openIssuesUnlinked": 2,
       "openPullRequests": 6,
       "openPullRequestsNonBot": 3
     },
@@ -714,8 +714,8 @@
       "pushedAt": "2026-12-24T21:03:41Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 16,
-      "openPullRequestsNonBot": 10
+      "openPullRequests": 17,
+      "openPullRequestsNonBot": 11
     },
     {
       "name": "terminus",
@@ -724,10 +724,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 746,
-      "pushedAt": "2026-12-26T12:08:18Z",
+      "pushedAt": "2026-12-26T16:25:43Z",
       "openIssues": 7,
       "openIssuesUnlinked": 5,
-      "openPullRequests": 9,
+      "openPullRequests": 10,
       "openPullRequestsNonBot": 1
     },
     {

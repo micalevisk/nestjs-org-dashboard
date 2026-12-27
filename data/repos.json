@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-27T08:55:17Z",
+  "generatedAt": "2026-12-27T16:17:23Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -36,8 +36,8 @@
       "isFork": false,
       "stars": 21,
       "pushedAt": "2026-12-25T00:45:27Z",
-      "openIssues": 2,
-      "openIssuesUnlinked": 1,
+      "openIssues": 3,
+      "openIssuesUnlinked": 2,
       "openPullRequests": 8,
       "openPullRequestsNonBot": 2
     },
@@ -476,7 +476,7 @@
       "description": "Configuration module for Nest framework (node.js) 🐺 ",
       "isArchived": false,
       "isFork": false,
-      "stars": 445,
+      "stars": 446,
       "pushedAt": "2026-12-24T17:58:00Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77501,
+      "stars": 77508,
       "pushedAt": "2026-12-25T08:49:26Z",
       "openIssues": 15,
       "openIssuesUnlinked": 10,
-      "openPullRequests": 83,
-      "openPullRequestsNonBot": 58
+      "openPullRequests": 85,
+      "openPullRequestsNonBot": 60
     },
     {
       "name": "nest-cli",
@@ -688,8 +688,8 @@
       "pushedAt": "2026-12-24T14:36:18Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 2,
-      "openPullRequestsNonBot": 1
+      "openPullRequests": 3,
+      "openPullRequestsNonBot": 2
     },
     {
       "name": "store-kit",

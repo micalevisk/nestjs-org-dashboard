@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-27T16:17:23Z",
+  "generatedAt": "2026-12-27T21:28:35Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -38,8 +38,8 @@
       "pushedAt": "2026-12-25T00:45:27Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 8,
-      "openPullRequestsNonBot": 2
+      "openPullRequests": 9,
+      "openPullRequestsNonBot": 3
     },
     {
       "name": "authorization",
@@ -164,7 +164,7 @@
       "description": "Elasticsearch module based on the official elasticsearch package 🌿",
       "isArchived": false,
       "isFork": false,
-      "stars": 415,
+      "stars": 416,
       "pushedAt": "2026-12-23T04:51:08Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -437,7 +437,7 @@
       "description": "JWT utilities module based on the jsonwebtoken package 🔓",
       "isArchived": false,
       "isFork": false,
-      "stars": 688,
+      "stars": 689,
       "pushedAt": "2026-12-23T14:39:53Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77508,
+      "stars": 77512,
       "pushedAt": "2026-12-25T08:49:26Z",
       "openIssues": 15,
       "openIssuesUnlinked": 10,
-      "openPullRequests": 85,
-      "openPullRequestsNonBot": 60
+      "openPullRequests": 92,
+      "openPullRequestsNonBot": 67
     },
     {
       "name": "nest-cli",
@@ -736,7 +736,7 @@
       "description": "A rate limiting module for NestJS to work with Fastify, Express, GQL, Websockets, and RPC 🧭 ",
       "isArchived": false,
       "isFork": false,
-      "stars": 717,
+      "stars": 718,
       "pushedAt": "2026-12-26T04:34:57Z",
       "openIssues": 3,
       "openIssuesUnlinked": 1,

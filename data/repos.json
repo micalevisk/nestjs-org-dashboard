@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-27T21:28:35Z",
+  "generatedAt": "2026-12-28T02:11:43Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -22,10 +22,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 23,
-      "pushedAt": "2026-12-27T04:04:34Z",
+      "pushedAt": "2026-12-28T01:35:42Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 5,
+      "openPullRequests": 4,
       "openPullRequestsNonBot": 3
     },
     {
@@ -61,11 +61,11 @@
       "isArchived": false,
       "isFork": false,
       "stars": 13229,
-      "pushedAt": "2026-12-21T12:02:01Z",
+      "pushedAt": "2026-12-28T00:27:30Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 7,
-      "openPullRequestsNonBot": 7
+      "openPullRequests": 5,
+      "openPullRequestsNonBot": 5
     },
     {
       "name": "bull",
@@ -138,7 +138,7 @@
       "description": "The official documentation https://docs.nestjs.com 📕",
       "isArchived": false,
       "isFork": false,
-      "stars": 1375,
+      "stars": 1374,
       "pushedAt": "2026-12-23T23:43:39Z",
       "openIssues": 5,
       "openIssuesUnlinked": 2,
@@ -308,7 +308,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1,
-      "pushedAt": "2026-12-22T20:00:10Z",
+      "pushedAt": "2026-12-28T01:39:53Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 10,
@@ -503,10 +503,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 577,
-      "pushedAt": "2026-12-24T14:38:03Z",
+      "pushedAt": "2026-12-28T01:41:44Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 4,
+      "openPullRequests": 5,
       "openPullRequestsNonBot": 2
     },
     {
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77512,
+      "stars": 77510,
       "pushedAt": "2026-12-25T08:49:26Z",
       "openIssues": 15,
       "openIssuesUnlinked": 10,
-      "openPullRequests": 92,
-      "openPullRequestsNonBot": 67
+      "openPullRequests": 95,
+      "openPullRequestsNonBot": 70
     },
     {
       "name": "nest-cli",
@@ -542,7 +542,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 190,
-      "pushedAt": "2026-12-26T04:39:04Z",
+      "pushedAt": "2026-12-28T01:41:15Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 14,
@@ -711,10 +711,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1913,
-      "pushedAt": "2026-12-24T21:03:41Z",
+      "pushedAt": "2026-12-28T01:41:56Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 18,
+      "openPullRequests": 19,
       "openPullRequestsNonBot": 12
     },
     {
@@ -724,10 +724,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 746,
-      "pushedAt": "2026-12-27T04:10:54Z",
+      "pushedAt": "2026-12-28T01:34:09Z",
       "openIssues": 7,
       "openIssuesUnlinked": 5,
-      "openPullRequests": 13,
+      "openPullRequests": 14,
       "openPullRequestsNonBot": 1
     },
     {

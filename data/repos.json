@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-30T01:53:32Z",
+  "generatedAt": "2026-12-30T09:24:42Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -22,7 +22,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 23,
-      "pushedAt": "2026-12-29T21:40:06Z",
+      "pushedAt": "2026-12-30T05:34:01Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 2,
@@ -35,10 +35,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 21,
-      "pushedAt": "2026-12-29T17:01:25Z",
+      "pushedAt": "2026-12-30T02:44:54Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 9,
+      "openPullRequests": 8,
       "openPullRequestsNonBot": 0
     },
     {
@@ -48,10 +48,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 10,
-      "pushedAt": "2026-12-29T17:08:10Z",
+      "pushedAt": "2026-12-30T09:16:52Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 5,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 0
     },
     {
@@ -74,10 +74,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 714,
-      "pushedAt": "2026-12-29T17:03:42Z",
+      "pushedAt": "2026-12-30T09:15:03Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 10,
+      "openPullRequests": 8,
       "openPullRequestsNonBot": 1
     },
     {
@@ -87,10 +87,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 170,
-      "pushedAt": "2026-12-29T21:41:10Z",
+      "pushedAt": "2026-12-30T05:33:59Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 5,
+      "openPullRequests": 4,
       "openPullRequestsNonBot": 1
     },
     {
@@ -99,11 +99,11 @@
       "description": "Configuration module for Nest framework (node.js) 🍓",
       "isArchived": false,
       "isFork": false,
-      "stars": 595,
-      "pushedAt": "2026-12-29T17:02:40Z",
+      "stars": 596,
+      "pushedAt": "2026-12-30T09:15:56Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 5,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 1
     },
     {
@@ -113,7 +113,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 130,
-      "pushedAt": "2026-12-28T18:22:42Z",
+      "pushedAt": "2026-12-30T09:15:38Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
       "openPullRequests": 15,
@@ -126,11 +126,11 @@
       "isArchived": false,
       "isFork": false,
       "stars": 951,
-      "pushedAt": "2026-12-29T21:40:15Z",
-      "openIssues": 2,
+      "pushedAt": "2026-12-30T05:35:14Z",
+      "openIssues": 3,
       "openIssuesUnlinked": 1,
       "openPullRequests": 4,
-      "openPullRequestsNonBot": 1
+      "openPullRequestsNonBot": 2
     },
     {
       "name": "docs.nestjs.com",
@@ -139,11 +139,11 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1374,
-      "pushedAt": "2026-12-29T13:15:32Z",
+      "pushedAt": "2026-12-30T03:47:19Z",
       "openIssues": 5,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 24,
-      "openPullRequestsNonBot": 17
+      "openPullRequests": 26,
+      "openPullRequestsNonBot": 18
     },
     {
       "name": "drizzle",
@@ -152,10 +152,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 25,
-      "pushedAt": "2026-12-29T17:07:05Z",
+      "pushedAt": "2026-12-30T02:46:47Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 2,
+      "openPullRequests": 1,
       "openPullRequestsNonBot": 0
     },
     {
@@ -165,10 +165,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 416,
-      "pushedAt": "2026-12-29T16:59:45Z",
+      "pushedAt": "2026-12-30T09:16:06Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 5,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 0
     },
     {
@@ -178,10 +178,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 252,
-      "pushedAt": "2026-12-29T21:37:57Z",
+      "pushedAt": "2026-12-30T05:34:35Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 2,
+      "openPullRequests": 1,
       "openPullRequestsNonBot": 0
     },
     {
@@ -191,7 +191,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1,
-      "pushedAt": "2026-12-29T17:08:30Z",
+      "pushedAt": "2026-12-30T02:43:55Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 10,
@@ -204,7 +204,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2,
-      "pushedAt": "2026-12-29T17:08:50Z",
+      "pushedAt": "2026-12-30T02:43:58Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 10,
@@ -308,7 +308,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1,
-      "pushedAt": "2026-12-29T17:03:38Z",
+      "pushedAt": "2026-12-30T02:43:51Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 10,
@@ -385,7 +385,7 @@
       "description": "GraphQL (TypeScript) module for Nest framework (node.js) 🍷",
       "isArchived": false,
       "isFork": false,
-      "stars": 1555,
+      "stars": 1554,
       "pushedAt": "2026-12-30T00:14:18Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
@@ -399,10 +399,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 12,
-      "pushedAt": "2026-12-29T17:03:23Z",
+      "pushedAt": "2026-12-30T02:36:14Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 1,
+      "openPullRequests": 0,
       "openPullRequestsNonBot": 0
     },
     {
@@ -412,10 +412,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 6,
-      "pushedAt": "2026-12-29T16:58:54Z",
+      "pushedAt": "2026-12-30T09:17:00Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 5,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 0
     },
     {
@@ -425,10 +425,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 7,
-      "pushedAt": "2026-12-29T17:06:14Z",
+      "pushedAt": "2026-12-30T02:39:05Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 5,
+      "openPullRequests": 4,
       "openPullRequestsNonBot": 0
     },
     {
@@ -437,11 +437,11 @@
       "description": "JWT utilities module based on the jsonwebtoken package 🔓",
       "isArchived": false,
       "isFork": false,
-      "stars": 689,
-      "pushedAt": "2026-12-29T17:03:38Z",
+      "stars": 690,
+      "pushedAt": "2026-12-30T02:48:44Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 3,
+      "openPullRequests": 2,
       "openPullRequestsNonBot": 0
     },
     {
@@ -451,10 +451,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 14,
-      "pushedAt": "2026-12-29T17:03:37Z",
+      "pushedAt": "2026-12-30T02:42:57Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 4,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 0
     },
     {
@@ -464,10 +464,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 12,
-      "pushedAt": "2026-12-29T17:06:58Z",
+      "pushedAt": "2026-12-30T02:48:01Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 1,
+      "openPullRequests": 0,
       "openPullRequestsNonBot": 0
     },
     {
@@ -476,11 +476,11 @@
       "description": "Configuration module for Nest framework (node.js) 🐺 ",
       "isArchived": false,
       "isFork": false,
-      "stars": 446,
-      "pushedAt": "2026-12-29T17:07:04Z",
+      "stars": 447,
+      "pushedAt": "2026-12-30T02:44:03Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 4,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 1
     },
     {
@@ -490,10 +490,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 21,
-      "pushedAt": "2026-12-29T21:40:20Z",
+      "pushedAt": "2026-12-30T05:36:22Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 2,
+      "openPullRequests": 1,
       "openPullRequestsNonBot": 1
     },
     {
@@ -503,10 +503,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 577,
-      "pushedAt": "2026-12-29T21:40:11Z",
+      "pushedAt": "2026-12-30T05:36:46Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 6,
+      "openPullRequests": 5,
       "openPullRequestsNonBot": 2
     },
     {
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77516,
-      "pushedAt": "2026-12-29T16:52:49Z",
+      "stars": 77519,
+      "pushedAt": "2026-12-30T08:57:50Z",
       "openIssues": 12,
       "openIssuesUnlinked": 8,
-      "openPullRequests": 56,
-      "openPullRequestsNonBot": 39
+      "openPullRequests": 60,
+      "openPullRequestsNonBot": 41
     },
     {
       "name": "nest-cli",
@@ -528,7 +528,7 @@
       "description": "CLI tool for Nest applications 🍹 ",
       "isArchived": false,
       "isFork": false,
-      "stars": 2214,
+      "stars": 2215,
       "pushedAt": "2026-12-29T21:38:09Z",
       "openIssues": 3,
       "openIssuesUnlinked": 1,
@@ -542,7 +542,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 190,
-      "pushedAt": "2026-12-28T18:22:45Z",
+      "pushedAt": "2026-12-30T02:48:24Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 14,
@@ -607,7 +607,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 19,
-      "pushedAt": "2026-12-29T16:59:44Z",
+      "pushedAt": "2026-12-30T02:41:31Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
       "openPullRequests": 4,
@@ -620,10 +620,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 562,
-      "pushedAt": "2026-12-29T21:40:16Z",
+      "pushedAt": "2026-12-30T05:32:58Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 3,
+      "openPullRequests": 2,
       "openPullRequestsNonBot": 1
     },
     {
@@ -633,10 +633,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 17,
-      "pushedAt": "2026-12-29T17:06:00Z",
+      "pushedAt": "2026-12-30T09:16:52Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 5,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 0
     },
     {
@@ -646,10 +646,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 432,
-      "pushedAt": "2026-12-29T17:07:11Z",
+      "pushedAt": "2026-12-30T09:15:07Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 8,
+      "openPullRequests": 6,
       "openPullRequestsNonBot": 3
     },
     {
@@ -658,11 +658,11 @@
       "description": "Nest architecture element generation based on Angular schematics 🎬",
       "isArchived": false,
       "isFork": false,
-      "stars": 437,
-      "pushedAt": "2026-12-29T21:39:02Z",
+      "stars": 438,
+      "pushedAt": "2026-12-30T05:35:15Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 7,
+      "openPullRequests": 6,
       "openPullRequestsNonBot": 3
     },
     {
@@ -672,11 +672,11 @@
       "isArchived": false,
       "isFork": false,
       "stars": 517,
-      "pushedAt": "2026-12-29T16:59:43Z",
-      "openIssues": 2,
+      "pushedAt": "2026-12-30T02:39:13Z",
+      "openIssues": 3,
       "openIssuesUnlinked": 0,
       "openPullRequests": 6,
-      "openPullRequestsNonBot": 2
+      "openPullRequestsNonBot": 3
     },
     {
       "name": "storage",
@@ -685,10 +685,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 16,
-      "pushedAt": "2026-12-29T17:04:44Z",
+      "pushedAt": "2026-12-30T02:47:22Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 2,
+      "openPullRequests": 1,
       "openPullRequestsNonBot": 0
     },
     {
@@ -698,10 +698,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1,
-      "pushedAt": "2026-12-28T20:49:25Z",
+      "pushedAt": "2026-12-30T02:37:37Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 2,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 0
     },
     {
@@ -710,12 +710,12 @@
       "description": "OpenAPI (Swagger) module for Nest framework (node.js) :earth_americas:",
       "isArchived": false,
       "isFork": false,
-      "stars": 1913,
-      "pushedAt": "2026-12-29T21:40:08Z",
+      "stars": 1912,
+      "pushedAt": "2026-12-30T05:36:22Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 11,
-      "openPullRequestsNonBot": 4
+      "openPullRequests": 12,
+      "openPullRequestsNonBot": 6
     },
     {
       "name": "terminus",
@@ -724,7 +724,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 746,
-      "pushedAt": "2026-12-29T17:02:23Z",
+      "pushedAt": "2026-12-30T09:19:42Z",
       "openIssues": 7,
       "openIssuesUnlinked": 4,
       "openPullRequests": 17,
@@ -749,11 +749,11 @@
       "description": "TypeORM module for Nest framework (node.js)  🍇",
       "isArchived": false,
       "isFork": false,
-      "stars": 2175,
-      "pushedAt": "2026-12-29T17:04:39Z",
+      "stars": 2176,
+      "pushedAt": "2026-12-30T02:43:22Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 5,
+      "openPullRequests": 4,
       "openPullRequestsNonBot": 2
     },
     {
@@ -776,10 +776,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 7,
-      "pushedAt": "2026-12-29T21:41:56Z",
+      "pushedAt": "2026-12-30T05:35:37Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 4,
+      "openPullRequests": 3,
       "openPullRequestsNonBot": 0
     },
     {
@@ -789,10 +789,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 12,
-      "pushedAt": "2026-12-29T21:40:26Z",
+      "pushedAt": "2026-12-30T05:35:44Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 3,
+      "openPullRequests": 2,
       "openPullRequestsNonBot": 0
     }
   ]

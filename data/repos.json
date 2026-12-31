@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-30T23:40:32Z",
+  "generatedAt": "2026-12-31T06:34:00Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -12,8 +12,8 @@
       "pushedAt": "2026-12-09T07:17:50Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 1,
-      "openPullRequestsNonBot": 0
+      "openPullRequests": 2,
+      "openPullRequestsNonBot": 1
     },
     {
       "name": "ai",
@@ -60,7 +60,7 @@
       "description": "A curated list of awesome things related to NestJS 😎",
       "isArchived": false,
       "isFork": false,
-      "stars": 13232,
+      "stars": 13233,
       "pushedAt": "2026-12-28T00:27:30Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
@@ -74,10 +74,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 714,
-      "pushedAt": "2026-12-30T14:12:25Z",
+      "pushedAt": "2026-12-31T05:07:08Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 9,
+      "openPullRequests": 8,
       "openPullRequestsNonBot": 1
     },
     {
@@ -113,10 +113,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 130,
-      "pushedAt": "2026-12-30T09:15:38Z",
+      "pushedAt": "2026-12-31T04:06:36Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 15,
+      "openPullRequests": 16,
       "openPullRequestsNonBot": 0
     },
     {
@@ -139,10 +139,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1374,
-      "pushedAt": "2026-12-30T13:48:51Z",
+      "pushedAt": "2026-12-31T04:01:21Z",
       "openIssues": 5,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 26,
+      "openPullRequests": 29,
       "openPullRequestsNonBot": 18
     },
     {
@@ -204,7 +204,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2,
-      "pushedAt": "2026-12-30T20:38:19Z",
+      "pushedAt": "2026-12-31T05:06:57Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 10,
@@ -503,10 +503,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 577,
-      "pushedAt": "2026-12-30T20:36:47Z",
+      "pushedAt": "2026-12-31T05:05:01Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 5,
+      "openPullRequests": 4,
       "openPullRequestsNonBot": 2
     },
     {
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77537,
-      "pushedAt": "2026-12-30T11:19:29Z",
+      "stars": 77542,
+      "pushedAt": "2026-12-31T02:59:25Z",
       "openIssues": 12,
       "openIssuesUnlinked": 9,
-      "openPullRequests": 47,
-      "openPullRequestsNonBot": 28
+      "openPullRequests": 51,
+      "openPullRequestsNonBot": 31
     },
     {
       "name": "nest-cli",
@@ -529,10 +529,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2215,
-      "pushedAt": "2026-12-30T13:56:57Z",
+      "pushedAt": "2026-12-30T23:57:07Z",
       "openIssues": 3,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 13,
+      "openPullRequests": 12,
       "openPullRequestsNonBot": 3
     },
     {
@@ -542,10 +542,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 190,
-      "pushedAt": "2026-12-30T13:47:50Z",
+      "pushedAt": "2026-12-31T04:02:35Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 14,
+      "openPullRequests": 15,
       "openPullRequestsNonBot": 0
     },
     {
@@ -662,8 +662,8 @@
       "pushedAt": "2026-12-30T14:09:06Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 6,
-      "openPullRequestsNonBot": 3
+      "openPullRequests": 7,
+      "openPullRequestsNonBot": 4
     },
     {
       "name": "serve-static",
@@ -714,8 +714,8 @@
       "pushedAt": "2026-12-30T13:48:51Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 11,
-      "openPullRequestsNonBot": 5
+      "openPullRequests": 12,
+      "openPullRequestsNonBot": 6
     },
     {
       "name": "terminus",
@@ -724,10 +724,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 747,
-      "pushedAt": "2026-12-30T20:47:23Z",
+      "pushedAt": "2026-12-31T05:06:54Z",
       "openIssues": 7,
       "openIssuesUnlinked": 4,
-      "openPullRequests": 17,
+      "openPullRequests": 16,
       "openPullRequestsNonBot": 3
     },
     {

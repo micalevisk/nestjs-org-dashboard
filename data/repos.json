@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-31T06:34:00Z",
+  "generatedAt": "2026-12-31T15:21:00Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -73,7 +73,7 @@
       "description": "Bull module for Nest framework (node.js) :cow: ",
       "isArchived": false,
       "isFork": false,
-      "stars": 714,
+      "stars": 715,
       "pushedAt": "2026-12-31T05:07:08Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
@@ -142,8 +142,8 @@
       "pushedAt": "2026-12-31T04:01:21Z",
       "openIssues": 5,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 29,
-      "openPullRequestsNonBot": 18
+      "openPullRequests": 30,
+      "openPullRequestsNonBot": 19
     },
     {
       "name": "drizzle",
@@ -389,8 +389,8 @@
       "pushedAt": "2026-12-30T13:51:30Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 16,
-      "openPullRequestsNonBot": 3
+      "openPullRequests": 17,
+      "openPullRequestsNonBot": 4
     },
     {
       "name": "http-client",
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77542,
+      "stars": 77543,
       "pushedAt": "2026-12-31T02:59:25Z",
       "openIssues": 12,
       "openIssuesUnlinked": 9,
-      "openPullRequests": 51,
-      "openPullRequestsNonBot": 31
+      "openPullRequests": 53,
+      "openPullRequestsNonBot": 33
     },
     {
       "name": "nest-cli",
@@ -532,8 +532,8 @@
       "pushedAt": "2026-12-30T23:57:07Z",
       "openIssues": 3,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 12,
-      "openPullRequestsNonBot": 3
+      "openPullRequests": 13,
+      "openPullRequestsNonBot": 4
     },
     {
       "name": "nestjs.com",
@@ -662,8 +662,8 @@
       "pushedAt": "2026-12-30T14:09:06Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 7,
-      "openPullRequestsNonBot": 4
+      "openPullRequests": 8,
+      "openPullRequestsNonBot": 5
     },
     {
       "name": "serve-static",
@@ -675,8 +675,8 @@
       "pushedAt": "2026-12-30T02:39:13Z",
       "openIssues": 2,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 5,
-      "openPullRequestsNonBot": 2
+      "openPullRequests": 6,
+      "openPullRequestsNonBot": 3
     },
     {
       "name": "storage",
@@ -714,8 +714,8 @@
       "pushedAt": "2026-12-30T13:48:51Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 12,
-      "openPullRequestsNonBot": 6
+      "openPullRequests": 13,
+      "openPullRequestsNonBot": 7
     },
     {
       "name": "terminus",

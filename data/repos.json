@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2027-01-01T02:46:24Z",
+  "generatedAt": "2027-01-01T11:13:43Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -25,8 +25,8 @@
       "pushedAt": "2026-12-30T20:38:52Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 0,
-      "openPullRequestsNonBot": 0
+      "openPullRequests": 1,
+      "openPullRequestsNonBot": 1
     },
     {
       "name": "authentication",
@@ -74,10 +74,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 715,
-      "pushedAt": "2026-12-31T17:58:57Z",
+      "pushedAt": "2027-01-01T04:44:18Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 9,
+      "openPullRequests": 8,
       "openPullRequestsNonBot": 1
     },
     {
@@ -142,8 +142,8 @@
       "pushedAt": "2026-12-31T04:01:21Z",
       "openIssues": 5,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 32,
-      "openPullRequestsNonBot": 21
+      "openPullRequests": 34,
+      "openPullRequestsNonBot": 23
     },
     {
       "name": "drizzle",
@@ -320,7 +320,7 @@
       "description": "A multi-tenant SaaS backend in Node.js with NestJS: organizations, roles, invitations, tenant-scoped data, an audit log. The finished app of the NestJS tutorial.",
       "isArchived": false,
       "isFork": false,
-      "stars": 3,
+      "stars": 4,
       "pushedAt": "2026-12-29T16:57:26Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
@@ -428,8 +428,8 @@
       "pushedAt": "2026-12-30T09:28:31Z",
       "openIssues": 1,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 3,
-      "openPullRequestsNonBot": 0
+      "openPullRequests": 4,
+      "openPullRequestsNonBot": 1
     },
     {
       "name": "jwt",
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77549,
+      "stars": 77558,
       "pushedAt": "2027-01-01T00:58:01Z",
-      "openIssues": 12,
-      "openIssuesUnlinked": 9,
-      "openPullRequests": 63,
-      "openPullRequestsNonBot": 41
+      "openIssues": 13,
+      "openIssuesUnlinked": 10,
+      "openPullRequests": 66,
+      "openPullRequestsNonBot": 44
     },
     {
       "name": "nest-cli",
@@ -571,8 +571,8 @@
       "pushedAt": "2026-12-22T13:08:41Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
-      "openPullRequests": 0,
-      "openPullRequestsNonBot": 0
+      "openPullRequests": 1,
+      "openPullRequestsNonBot": 1
     },
     {
       "name": "observe-jetbrains",
@@ -620,10 +620,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 562,
-      "pushedAt": "2026-12-31T18:05:16Z",
+      "pushedAt": "2027-01-01T04:40:14Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 3,
+      "openPullRequests": 2,
       "openPullRequestsNonBot": 1
     },
     {
@@ -659,10 +659,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 438,
-      "pushedAt": "2026-12-30T14:09:06Z",
+      "pushedAt": "2027-01-01T04:39:55Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 8,
+      "openPullRequests": 9,
       "openPullRequestsNonBot": 5
     },
     {
@@ -724,10 +724,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 747,
-      "pushedAt": "2026-12-31T18:13:34Z",
+      "pushedAt": "2027-01-01T04:39:36Z",
       "openIssues": 7,
       "openIssuesUnlinked": 4,
-      "openPullRequests": 16,
+      "openPullRequests": 15,
       "openPullRequestsNonBot": 3
     },
     {

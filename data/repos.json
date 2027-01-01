@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2026-12-31T21:53:26Z",
+  "generatedAt": "2027-01-01T02:46:24Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -142,8 +142,8 @@
       "pushedAt": "2026-12-31T04:01:21Z",
       "openIssues": 5,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 31,
-      "openPullRequestsNonBot": 20
+      "openPullRequests": 32,
+      "openPullRequestsNonBot": 21
     },
     {
       "name": "drizzle",
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77545,
-      "pushedAt": "2026-12-31T02:59:25Z",
+      "stars": 77549,
+      "pushedAt": "2027-01-01T00:58:01Z",
       "openIssues": 12,
       "openIssuesUnlinked": 9,
-      "openPullRequests": 56,
-      "openPullRequestsNonBot": 36
+      "openPullRequests": 63,
+      "openPullRequestsNonBot": 41
     },
     {
       "name": "nest-cli",

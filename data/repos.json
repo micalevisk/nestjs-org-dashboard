@@ -1,6 +1,6 @@
 {
   "org": "nestjs",
-  "generatedAt": "2027-01-01T18:54:19Z",
+  "generatedAt": "2027-01-02T00:45:07Z",
   "repos": [
     {
       "name": "agent-skills",
@@ -138,12 +138,12 @@
       "description": "The official documentation https://docs.nestjs.com 📕",
       "isArchived": false,
       "isFork": false,
-      "stars": 1374,
+      "stars": 1375,
       "pushedAt": "2027-01-01T14:21:37Z",
       "openIssues": 5,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 35,
-      "openPullRequestsNonBot": 24
+      "openPullRequests": 37,
+      "openPullRequestsNonBot": 26
     },
     {
       "name": "drizzle",
@@ -295,7 +295,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 2,
-      "pushedAt": "2027-01-01T16:25:23Z",
+      "pushedAt": "2027-01-01T20:05:42Z",
       "openIssues": 0,
       "openIssuesUnlinked": 0,
       "openPullRequests": 10,
@@ -389,8 +389,8 @@
       "pushedAt": "2026-12-30T13:51:30Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
-      "openPullRequests": 17,
-      "openPullRequestsNonBot": 4
+      "openPullRequests": 18,
+      "openPullRequestsNonBot": 5
     },
     {
       "name": "http-client",
@@ -515,12 +515,12 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "isArchived": false,
       "isFork": false,
-      "stars": 77563,
-      "pushedAt": "2027-01-01T00:58:01Z",
+      "stars": 77566,
+      "pushedAt": "2027-01-01T20:08:58Z",
       "openIssues": 13,
       "openIssuesUnlinked": 10,
-      "openPullRequests": 68,
-      "openPullRequestsNonBot": 46
+      "openPullRequests": 69,
+      "openPullRequestsNonBot": 47
     },
     {
       "name": "nest-cli",
@@ -662,8 +662,8 @@
       "pushedAt": "2027-01-01T04:39:55Z",
       "openIssues": 2,
       "openIssuesUnlinked": 1,
-      "openPullRequests": 10,
-      "openPullRequestsNonBot": 6
+      "openPullRequests": 11,
+      "openPullRequestsNonBot": 7
     },
     {
       "name": "serve-static",
@@ -711,7 +711,7 @@
       "isArchived": false,
       "isFork": false,
       "stars": 1913,
-      "pushedAt": "2026-12-30T13:48:51Z",
+      "pushedAt": "2027-01-01T20:08:07Z",
       "openIssues": 3,
       "openIssuesUnlinked": 2,
       "openPullRequests": 14,
@@ -724,10 +724,10 @@
       "isArchived": false,
       "isFork": false,
       "stars": 747,
-      "pushedAt": "2027-01-01T16:29:06Z",
+      "pushedAt": "2027-01-01T23:56:28Z",
       "openIssues": 7,
       "openIssuesUnlinked": 4,
-      "openPullRequests": 15,
+      "openPullRequests": 13,
       "openPullRequestsNonBot": 4
     },
     {
